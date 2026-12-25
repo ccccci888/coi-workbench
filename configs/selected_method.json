@@ -1,0 +1,32 @@
+{
+  "schema": "fishbarcode.method-selection.v1",
+  "status": "prototype_method_selected",
+  "scientific_algorithmic_novelty_established": false,
+  "primary": {
+    "engine": "NCBI BLAST+",
+    "version": "2.17.0+",
+    "policy": "reports/selected_method_policy.json",
+    "policy_sha256": "d4b7df900fba4135adfd547552d7f476958430fe0310e76683540deed84df853",
+    "reference_directory": "artifacts\\reference_coverage\\ref4\\reference",
+    "reference_records": 264,
+    "reference_species": 66,
+    "calibrated_correctness_probability": false
+  },
+  "optional_review": {
+    "engine": "MAFFT + IQ-TREE + EPA-ng + Gappa",
+    "enabled_by_default": false,
+    "image_id": "sha256:2c7cf2c00f1eb134a9b2572efff483366f1635e8f4ef775f51e29d1dcd5cae09",
+    "purpose": "Reference-tree placement and engine disagreement evidence; no automatic override of primary labels."
+  },
+  "rejected_as_core_novelty": [
+    "Unstable handcrafted verifier features",
+    "Unverified claim that a local model is globally best",
+    "Styling-only web wrapper"
+  ],
+  "product_contributions": [
+    "Per-sequence evidence/provenance chain",
+    "Conflict/ambiguity review queue with recorded reasons",
+    "Versioned reference libraries and reproducible run exports"
+  ],
+  "scope": "Method and backend workflow selection, not a deployed web product. Full 8059-record library requires a new snapshot and validation before replacing this reference."
+}

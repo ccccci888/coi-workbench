@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "default_method": "tie_guard",
+  "reference_sha256": "e767d5b3f4d57cf2fd04cb338a9e1361e6fcc9b1e793d438e88701b2c19e2ffd",
+  "reference_metadata_sha256": "46af8188dc10fda7fd74e79b2236363d1dd72ac9641dd266b4d07226110c733c",
+  "evaluated_query_length_bp": [
+    500,
+    749
+  ],
+  "policies": {
+    "tie_guard": {
+      "kind": "tie_guard",
+      "thresholds": {
+        "identity_percent": 99.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.0
+      }
+    }
+  },
+  "scope": "Expanded snapshot with source-internal specimen/group holdout. Confidence is not globally calibrated."
+}

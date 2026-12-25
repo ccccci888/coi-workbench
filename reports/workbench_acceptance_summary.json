@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-11",
+  "scope": "Engineering acceptance, not a new biological evaluation",
+  "unit_tests": {
+    "passed": 45,
+    "existing": 33,
+    "added": 12
+  },
+  "api": {
+    "passed": true,
+    "run_id": "b52baa40-4fa1-42f6-b48a-4056a8847ebd",
+    "native_external_queries": 73,
+    "feature_and_decision_checks": 730,
+    "max_model_score_delta": 2.7755575615628914e-16,
+    "same_snapshot_replay_identical": true,
+    "alternate_primary_methods": 2,
+    "export_checksum_files": 18,
+    "original_final_test_used": false
+  },
+  "browser": {
+    "passed": true,
+    "run_id": "c093f859-5f71-4d46-8cda-2a1bb05eb089",
+    "queries": 3,
+    "label_conflict": true,
+    "review_persisted": true,
+    "export_downloaded": true,
+    "mobile_no_overflow": true,
+    "browser_errors": []
+  },
+  "offline_bundle_replay": {
+    "queries": 73,
+    "query_outputs_identical": true,
+    "output_directory": "var/qa/offline-replay-01"
+  },
+  "limitations": [
+    "No workflow accuracy or user-efficiency improvement established",
+    "No public deployment",
+    "Original final test remains unused"
+  ],
+  "ui_refresh": {
+    "date": "2026-12-11",
+    "reference": "https://cncc-system.zviolin.online/",
+    "scope": "Frontend layout and visual design; recognition algorithms unchanged",
+    "browser": {
+      "passed": true,
+      "run_id": "41d807cc-7b3d-4a32-9424-596c277ef6c7",
+      "queries": 3,
+      "label_conflict": true,
+      "review_persisted": true,
+      "export_downloaded": true,
+      "mobile_no_overflow": true,
+      "evidence_tabs": 4,
+      "sidebar_collapse": true,
+      "responsive_widths": [
+        320,
+        390,
+        768,
+        1024,
+        1440
+      ],
+      "browser_errors": []
+    }
+  }
+}

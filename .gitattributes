@@ -1,0 +1,8 @@
+# Both manifests and the files they identify are verified byte for byte.
+/app_assets/** -text
+/data/examples/** -text
+/reports/coi_fragment_experiment.tsv -text
+*.joblib binary
+*.webp binary
+*.png binary
+*.sh text eol=lf

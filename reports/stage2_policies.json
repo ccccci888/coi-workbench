@@ -1,0 +1,105 @@
+{
+  "protocol_version": 1,
+  "reference_sha256": "5b7669cf2143034de23c728060bdf8e027395c89b5f9c22631d3426da058b7fe",
+  "reference_metadata_sha256": "9229c792a6891d19962d320034f43383ef4e2e0d0f60b06c08066786c92eb591",
+  "benchmark_manifest_sha256": "5e402033ced2a74e2be6239ad94f9eb8c4aa1056b77ed5f521ae86c11890c042",
+  "policies": {
+    "top1": {
+      "kind": "top1"
+    },
+    "fixed": {
+      "kind": "fixed",
+      "thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      }
+    },
+    "evidence": {
+      "kind": "fixed",
+      "thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      }
+    },
+    "length_aware": {
+      "kind": "length_aware",
+      "upper_bounds_bp": [
+        150,
+        300
+      ],
+      "bins": {
+        "ge_300": {
+          "identity_percent": 95.0,
+          "coverage_fraction": 0.8,
+          "species_margin_fraction": 0.0
+        },
+        "lt_150": {
+          "identity_percent": 95.0,
+          "coverage_fraction": 0.8,
+          "species_margin_fraction": 0.0
+        },
+        "lt_300": {
+          "identity_percent": 95.0,
+          "coverage_fraction": 0.8,
+          "species_margin_fraction": 0.0
+        }
+      }
+    }
+  },
+  "evaluated_query_length_bp": [
+    100,
+    707
+  ],
+  "calibration_adaptations": {
+    "ge_300": {
+      "calibration_gain_over_global_evidence": 0.0,
+      "adapted": false,
+      "candidate_thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      },
+      "selected_thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      }
+    },
+    "lt_150": {
+      "calibration_gain_over_global_evidence": 0.0,
+      "adapted": false,
+      "candidate_thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      },
+      "selected_thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      }
+    },
+    "lt_300": {
+      "calibration_gain_over_global_evidence": 0.0,
+      "adapted": false,
+      "candidate_thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      },
+      "selected_thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      }
+    }
+  },
+  "notes": [
+    "Fitted using calibration fold only. Rejection means review required, not proof of a new species.",
+    "Species-score margin is (best bit score - best different-species runner-up score)/best bit score.",
+    "The observed runner-up is conditional on the recorded BLAST search settings.",
+    "No probability calibration or validated genus-level assignment is provided."
+  ]
+}

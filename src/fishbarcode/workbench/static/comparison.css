@@ -1,0 +1,111 @@
+.comparison-form, .comparison-summary { margin-bottom: 18px; }
+.comparison-inputs, .comparison-layout, .comparison-groups, .comparison-metrics { display: grid; gap: 16px; }
+.comparison-inputs { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; align-items: end; }
+.comparison-inputs input { width: 100%; }
+.comparison-inputs label { display: block; margin-bottom: 6px; }
+.comparison-examples { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.comparison-examples-label { font-size: 0.875rem; font-weight: 600; }
+#comparison-history { margin-top: 18px; }
+.comparison-history-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 12px; border-radius: 10px; background: rgba(125, 190, 202, .12); }
+.comparison-history-row small { display: block; margin-top: 4px; }
+#comparison-status { margin: 8px 0 0; }
+#comparison-status:empty { display: none; }
+.comparison-groups, .comparison-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.comparison-fish {
+  display: grid;
+  align-content: start;
+  row-gap: 10px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #dcebf0;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .48);
+  overflow-wrap: anywhere;
+}
+.comparison-fish-header { display: flex; gap: 9px; align-items: flex-start; }
+.comparison-fish-header small { display: block; color: var(--muted); margin-top: 3px; }
+.comparison-fish-media { min-width: 0; }
+@supports (grid-template-rows: subgrid) {
+  .comparison-fish { grid-row: span 2; grid-template-rows: subgrid; }
+}
+.comparison-fish .result-fish-image { height: clamp(110px, 14vw, 172px); background: #eaf4f7; }
+.comparison-fish .fish-photo-note {
+  display: grid;
+  min-height: clamp(110px, 14vw, 172px);
+  place-items: center;
+  margin: 0;
+  padding: 10px;
+  border-radius: 9px;
+  background: #eaf4f7;
+  color: var(--muted);
+  font-size: .85rem;
+  text-align: center;
+}
+.comparison-id { flex: none; display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 8px; background: #d9eef3; color: #16485c; font-weight: 700; }
+.comparison-metrics { margin: 14px 0; }
+.comparison-metrics small { display: inline; }
+.comparison-summary p:last-child { margin-bottom: 0; }
+.comparison-caution { color: #785624; }
+.comparison-layout { grid-template-columns: minmax(0, 2fr) minmax(248px, 1fr); align-items: start; }
+.comparison-layout > section { min-width: 0; }
+.comparison-layout h2 { font-size: 1.1rem; }
+.comparison-layout .help { margin: 6px 0; }
+.comparison-blocks, .comparison-table { max-height: 31rem; overflow: auto; }
+.comparison-block { width: max-content; min-width: 100%; padding: 8px 10px; border-bottom: 1px solid #d8e6ee; }
+.comparison-block:focus { outline: 2px solid #487991; outline-offset: -2px; }
+.comparison-coordinates { font-size: .75rem; color: var(--muted); margin: 2px 0 4px; }
+.comparison-dna-row { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.comparison-dna-row span { color: #41667a; font-size: .75rem; font-weight: 650; }
+.comparison-dna-row code { font: .9rem/1.7 Consolas, monospace; letter-spacing: .035em; }
+.comparison-layout mark { color: #5e3711; background: #ffde97; border-radius: 2px; }
+.comparison-layout mark.comparison-current-site { outline: 2px solid #6b390e; background: #ffc45e; }
+.comparison-site { font-variant-numeric: tabular-nums; text-decoration: underline; }
+.comparison-validation { margin-top: 18px; }
+.comparison-validation summary { font-weight: 600; cursor: pointer; }
+.comparison-validation .table-scroll { margin-top: 10px; }
+.fragment-experiment { margin-bottom: 18px; }
+.fragment-experiment h2 { font-size: 1.1rem; }
+.fragment-form { margin-top: 12px; }
+.fragment-experiment .help { margin: 6px 0 12px; }
+.fragment-controls { display: grid; grid-template-columns: minmax(0, 2fr) minmax(5rem, .55fr) minmax(6rem, .6fr) auto; align-items: end; gap: 12px; }
+.fragment-controls > div { min-width: 0; }
+.fragment-controls label { display: block; margin-bottom: 6px; }
+.fragment-controls input, .fragment-controls select { width: 100%; }
+.fragment-slider-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: 12px; margin: 12px 0 5px; }
+.fragment-slider-row input[type="range"] { accent-color: #287b9f; padding: 0; border: 0; background: transparent; }
+.fragment-slider-row label, .fragment-slider-row output { color: var(--muted); font-size: .85rem; }
+.fragment-status { margin: 6px 0 0; font-size: .85rem; color: var(--muted); }
+.fragment-status:empty { display: none; }
+.fragment-outcome { border-top: 1px solid #d8e6ee; margin-top: 14px; padding-top: 14px; }
+.fragment-outcome h3 { font-size: 1rem; }
+.fragment-outcome h3 + p { margin-top: 6px; }
+.fragment-scores { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.fragment-scores .metric { overflow-wrap: anywhere; }
+.fragment-scoring { margin: 8px 0 12px; }
+.fragment-scoring summary { cursor: pointer; width: fit-content; color: #355f70; font-size: .875rem; }
+.fragment-sites { max-height: 12rem; }
+.fragment-sequence { margin-top: 10px; }
+.fragment-sequence summary { cursor: pointer; }
+.fragment-sequence code { display: block; overflow-wrap: anywhere; margin-top: 6px; }
+.fragment-sequence mark { background: #ffde97; color: #5e3711; border-radius: 2px; }
+@media (max-width: 1050px) {
+  .comparison-layout { grid-template-columns: minmax(0, 1fr); }
+  .comparison-table { max-height: 16rem; }
+}
+@media (max-width: 700px) {
+  .sidebar nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .sidebar nav a, body.nav-collapsed .sidebar nav a { gap: 5px; padding-inline: 5px; }
+  .comparison-inputs { grid-template-columns: minmax(0, 1fr); }
+  .comparison-groups, .comparison-metrics { gap: 9px; }
+  .comparison-fish { padding: 8px; }
+  .comparison-fish-header { gap: 5px; font-size: .9rem; }
+  .comparison-fish .result-fish-image, .comparison-fish .fish-photo-note {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 2 / 1;
+  }
+  .fragment-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fragment-controls > div:first-child, .fragment-controls button { grid-column: 1 / -1; }
+  .fragment-slider-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .fragment-slider-row label { grid-column: 1 / -1; }
+}

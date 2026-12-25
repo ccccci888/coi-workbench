@@ -1,0 +1,10 @@
+{
+  "checks": {
+    "stage2_benchmark_manifest_unchanged": true,
+    "stage2_search_manifest_unchanged": true,
+    "stage2_policy_unchanged": true,
+    "reference_sequences_unchanged": true,
+    "reference_metadata_unchanged": true
+  },
+  "note": "Final-test prediction/evaluation was not run."
+}

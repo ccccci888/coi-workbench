@@ -1,0 +1,10 @@
+{
+  "process_id": "FOA105-04",
+  "sample_id": "BW-A105",
+  "expected_species": "Squalus edmundsi",
+  "source_dataset_doi": "10.25919/8haz-aa91",
+  "licence": "CC BY 4.0",
+  "attribution": "Appleyard, Sharon; Ward, Robert; Pogonoski, John; Graham, Alastair; Last, Peter; Deagle, Bruce; & Holmes, Bronwyn (2024): Marine fishes (from Australia) COI barcode reference library. v3. CSIRO. Data Collection. https://doi.org/10.25919/8haz-aa91",
+  "partition": "dev_known",
+  "note": "Development example, never an independent final-test result."
+}

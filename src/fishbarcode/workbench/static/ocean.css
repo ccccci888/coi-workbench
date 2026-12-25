@@ -1,0 +1,140 @@
+:root {
+  --ink: var(--ocean-ink);
+  --muted: #4a6a79;
+  --blue: #208ca7;
+  --blue-strong: #135f80;
+  --line: #c7e1e8b3;
+  --glass: #f9fdfedb;
+  --ocean-wash: #e1f3f4;
+  --ocean-edge: #c9e6e9;
+  --ocean-emphasis: #0c6c75;
+  --ocean-tint: 56 125 169;
+  --ocean-spot-size: 195px;
+  --ocean-fade-in: .21s;
+  --ocean-fade-out: .16s;
+  --ocean-fade-curve: cubic-bezier(.35, 0, .35, 1);
+}
+
+body {
+  background: radial-gradient(ellipse at 90% 3%, #d2edf2, transparent 46%),
+    radial-gradient(ellipse at 5% 78%, #dceff6, transparent 52%), #eef8fa;
+}
+
+.topbar { background: #f2fafad9; }
+.sidebar { background: linear-gradient(155deg, #f8fdfd, #e5f5f6 80%); }
+nav a .icon { color: #4f8799; }
+nav a.active { background: #f4ffff; color: #15576b; }
+nav a.active::before { background: #34a7ad; }
+nav a.active .icon { color: #16848e; }
+
+.panel, .progress-panel, .stats { border-color: #faffff; }
+.stats, .info-callout { background: linear-gradient(126deg, #f6fcfc, #e5f5f7); }
+.metric, .pipeline span, .hash, .alignment { background: #eaf6f7; }
+.query-button.selected, .job.selected {
+  background: #e3f3f5;
+  border-color: var(--ocean-edge);
+}
+.query-button:hover, .job:hover { background: #eaf7f8; }
+.decision-card:not(.warning) {
+  background: linear-gradient(120deg, #e3f5f3, #f2fafb);
+  border-color: var(--ocean-edge);
+}
+.model-card .model-number, .stats strong, .metric strong, .scope-numbers strong { color: #236d80; }
+.detail-tab[aria-selected="true"] {
+  color: var(--ocean-emphasis);
+  border-bottom-color: #28a0a7;
+}
+.secondary:hover { color: var(--ocean-emphasis); }
+
+select, select:focus {
+  --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14'%3E%3Cpath d='m3 5 4 4 4-4' fill='none' stroke='%234f7888' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-image: var(--select-chevron);
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 14px 14px;
+}
+.filters select { padding-right: 32px; }
+
+@property --ocean-input-opacity {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
+
+@media (any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .ocean-reactive {
+    --ocean-x: 50%;
+    --ocean-y: 50%;
+    --ocean-tail-x: 50%;
+    --ocean-tail-y: 50%;
+    --ocean-tail-strength: 0;
+    --ocean-spot: radial-gradient(circle var(--ocean-spot-size) at var(--ocean-x) var(--ocean-y),
+      rgb(var(--ocean-tint) / .17),
+      rgb(var(--ocean-tint) / .13) 23%,
+      rgb(var(--ocean-tint) / .067) 51%,
+      rgb(var(--ocean-tint) / .018) 78%,
+      transparent 100%);
+    --ocean-trail: radial-gradient(circle calc(var(--ocean-spot-size) * .92) at var(--ocean-tail-x) var(--ocean-tail-y),
+      rgb(var(--ocean-tint) / calc(var(--ocean-tail-strength) * .075)),
+      rgb(var(--ocean-tint) / calc(var(--ocean-tail-strength) * .033)) 49%,
+      transparent 100%);
+    position: relative;
+    isolation: isolate;
+  }
+
+  .ocean-reactive::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background: var(--ocean-spot), var(--ocean-trail);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity var(--ocean-fade-out) var(--ocean-fade-curve);
+  }
+
+  .ocean-reactive.ocean-hover::after {
+    opacity: 1;
+    transition-duration: var(--ocean-fade-in);
+  }
+
+  .fish-hero { --ocean-spot-size: 255px; --ocean-tint: 29 111 153; }
+  :is(button, a, summary, .metric, .brand-symbol).ocean-reactive { --ocean-spot-size: 87px; }
+  .primary.ocean-reactive {
+    --ocean-tint: 3 45 79;
+    --ocean-spot-size: 98px;
+  }
+  .primary.ocean-reactive:hover {
+    background: linear-gradient(116deg, #087d79, #1b71b0);
+    transform: none;
+  }
+  :is(.warning, .review-prompt).ocean-reactive { --ocean-tint: 182 124 44; }
+
+  /* Form fields paint the same effect directly on their background. */
+  :is(input, textarea, select).ocean-reactive {
+    --ocean-spot-size: 134px;
+    --ocean-input-spot: radial-gradient(circle var(--ocean-spot-size) at var(--ocean-x) var(--ocean-y),
+      rgb(var(--ocean-tint) / var(--ocean-input-opacity)),
+      rgb(var(--ocean-tint) / calc(var(--ocean-input-opacity) * .66)) 25%,
+      rgb(var(--ocean-tint) / calc(var(--ocean-input-opacity) * .30)) 50%,
+      rgb(var(--ocean-tint) / calc(var(--ocean-input-opacity) * .08)) 76%,
+      transparent 100%), radial-gradient(circle calc(var(--ocean-spot-size) * .9) at var(--ocean-tail-x) var(--ocean-tail-y),
+      rgb(var(--ocean-tint) / calc(var(--ocean-input-opacity) * var(--ocean-tail-strength) * .42)),
+      transparent 100%);
+    background-image: var(--ocean-input-spot);
+    transition: background-color .18s, border-color .18s, box-shadow .18s,
+      --ocean-input-opacity var(--ocean-fade-out) var(--ocean-fade-curve);
+  }
+  :is(input, textarea, select).ocean-reactive.ocean-hover {
+    --ocean-input-opacity: .145;
+    transition-duration: .18s, .18s, .18s, var(--ocean-fade-in);
+  }
+  :is(input, textarea, select).ocean-reactive::after { content: none; }
+  select.ocean-reactive {
+    background-image: var(--select-chevron), var(--ocean-input-spot);
+    background-repeat: no-repeat;
+    background-position: right 12px center, center, center;
+    background-size: 14px 14px, 100% 100%, 100% 100%;
+  }
+}

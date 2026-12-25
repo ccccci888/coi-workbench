@@ -1,0 +1,36 @@
+{
+  "dataset": "Marine fishes (from Australia) COI barcode reference library",
+  "collection_api_id": 64190,
+  "version": 3,
+  "doi": "10.25919/8haz-aa91",
+  "licence": "Creative Commons Attribution 4.0 International Licence",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_metadata_url": "https://data.csiro.au/dap/ws/v2/collections/64190",
+  "attribution": "Appleyard, Sharon; Ward, Robert; Pogonoski, John; Graham, Alastair; Last, Peter; Deagle, Bruce; & Holmes, Bronwyn (2024): Marine fishes (from Australia) COI barcode reference library. v3. CSIRO. Data Collection. https://doi.org/10.25919/8haz-aa91",
+  "files": [
+    {
+      "filename": "DS-AUSDDP_COIsequences_Process_SampleID.fas",
+      "requested_url": "https://data.csiro.au/dap/ws/v2/collections/64190/data/76171503",
+      "resolved_url": "https://s3.data.csiro.au/dapprd/000062951v001/data/DS-AUSDDP_COIsequences_Process_SampleID.fas",
+      "retrieved_at_utc": "2026-12-06T14:32:16.033343+00:00",
+      "sha256": "7e0363f2a85d395b470a842e886f176a47de9f65d2a1c244bc31b4505b010eda",
+      "size_bytes": 6842221,
+      "content_type": "application/octet-stream",
+      "etag": "\"0ea9ec9489ce7186f3cea8bc7e9b05c4\"",
+      "last_modified": "Fri, 05 Jul 2024 01:29:46 GMT",
+      "elapsed_seconds": 3.891
+    },
+    {
+      "filename": "DS-AUSDDP_specimen_sheets.xlsx",
+      "requested_url": "https://data.csiro.au/dap/ws/v2/collections/64190/data/76171502",
+      "resolved_url": "https://s3.data.csiro.au/dapprd/000062951v001/data/DS-AUSDDP_specimen_sheets.xlsx",
+      "retrieved_at_utc": "2026-12-06T14:32:21.305099+00:00",
+      "sha256": "6721abbed4487b811b89f3fe7e5e3f2a7bfc7a1e88e78b47adf4c80e03c967fb",
+      "size_bytes": 982277,
+      "content_type": "application/octet-stream",
+      "etag": "\"50e7645a16b526b26bbadc0bc6123abd\"",
+      "last_modified": "Fri, 05 Jul 2024 01:29:46 GMT",
+      "elapsed_seconds": 5.906
+    }
+  ]
+}

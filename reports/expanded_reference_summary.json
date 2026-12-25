@@ -1,0 +1,493 @@
+{
+  "seed": 20261212,
+  "reference_records": 7285,
+  "reference_species": 1763,
+  "previous_final_reserved_records_excluded": 179,
+  "evaluation_scope": "New specimen/group-disjoint holdout from same original source. Old final test excluded and not evaluated.",
+  "search": {
+    "task": "megablast",
+    "word_size": 16,
+    "minimum_identity": 85.0
+  },
+  "thresholds": {
+    "identity_percent": 99.0,
+    "coverage_fraction": 0.9,
+    "species_margin_fraction": 0.0
+  },
+  "calibration": {
+    "known": 120,
+    "unknown": 48,
+    "correct": 111,
+    "wrong_known": 3,
+    "false_unknown": 5,
+    "top1_known": 116
+  },
+  "held_out": {
+    "known": 120,
+    "unknown": 48,
+    "correct": 115,
+    "wrong_known": 0,
+    "false_unknown": 2,
+    "top1_known": 120
+  },
+  "historical_threshold_on_expanded_holdout": {
+    "known": 120,
+    "unknown": 48,
+    "correct": 118,
+    "wrong_known": 0,
+    "false_unknown": 10,
+    "top1_known": 120
+  },
+  "calibration_grid": [
+    {
+      "thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 116,
+        "wrong_known": 3,
+        "false_unknown": 15,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.015
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 95,
+        "wrong_known": 0,
+        "false_unknown": 14,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.03
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 91,
+        "wrong_known": 0,
+        "false_unknown": 11,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.0
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 116,
+        "wrong_known": 3,
+        "false_unknown": 15,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.015
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 95,
+        "wrong_known": 0,
+        "false_unknown": 14,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.03
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 91,
+        "wrong_known": 0,
+        "false_unknown": 11,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 96.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 114,
+        "wrong_known": 3,
+        "false_unknown": 13,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 96.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.015
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 93,
+        "wrong_known": 0,
+        "false_unknown": 12,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 96.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.03
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 89,
+        "wrong_known": 0,
+        "false_unknown": 9,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 96.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.0
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 114,
+        "wrong_known": 3,
+        "false_unknown": 13,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 96.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.015
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 93,
+        "wrong_known": 0,
+        "false_unknown": 12,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 96.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.03
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 89,
+        "wrong_known": 0,
+        "false_unknown": 9,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 97.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 113,
+        "wrong_known": 3,
+        "false_unknown": 10,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 97.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.015
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 92,
+        "wrong_known": 0,
+        "false_unknown": 9,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 97.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.03
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 88,
+        "wrong_known": 0,
+        "false_unknown": 6,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 97.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.0
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 113,
+        "wrong_known": 3,
+        "false_unknown": 10,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 97.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.015
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 92,
+        "wrong_known": 0,
+        "false_unknown": 9,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 97.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.03
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 88,
+        "wrong_known": 0,
+        "false_unknown": 6,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 98.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 112,
+        "wrong_known": 3,
+        "false_unknown": 8,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 98.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.015
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 92,
+        "wrong_known": 0,
+        "false_unknown": 7,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 98.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.03
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 88,
+        "wrong_known": 0,
+        "false_unknown": 4,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 98.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.0
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 112,
+        "wrong_known": 3,
+        "false_unknown": 8,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 98.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.015
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 92,
+        "wrong_known": 0,
+        "false_unknown": 7,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 98.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.03
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 88,
+        "wrong_known": 0,
+        "false_unknown": 4,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 99.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 111,
+        "wrong_known": 3,
+        "false_unknown": 5,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 99.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.015
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 91,
+        "wrong_known": 0,
+        "false_unknown": 5,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 99.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.03
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 87,
+        "wrong_known": 0,
+        "false_unknown": 4,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 99.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.0
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 111,
+        "wrong_known": 3,
+        "false_unknown": 5,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 99.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.015
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 91,
+        "wrong_known": 0,
+        "false_unknown": 5,
+        "top1_known": 116
+      }
+    },
+    {
+      "thresholds": {
+        "identity_percent": 99.0,
+        "coverage_fraction": 0.9,
+        "species_margin_fraction": 0.03
+      },
+      "metrics": {
+        "known": 120,
+        "unknown": 48,
+        "correct": 87,
+        "wrong_known": 0,
+        "false_unknown": 4,
+        "top1_known": 116
+      }
+    }
+  ]
+}

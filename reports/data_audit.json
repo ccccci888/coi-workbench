@@ -1,0 +1,53 @@
+{
+  "parameters": {
+    "min_ungapped_length": 500,
+    "max_ungapped_length": 800,
+    "max_ambiguous_fraction": 0.01
+  },
+  "source_fasta_records": 9767,
+  "source_specimen_rows": 9767,
+  "unmatched_metadata_ids": [],
+  "raw_length_range": [
+    316,
+    749
+  ],
+  "raw_characters": {
+    "A": 1507219,
+    "G": 1163517,
+    "T": 1885993,
+    "C": 1795283,
+    "-": 39014,
+    "Y": 85,
+    "S": 38,
+    "N": 9726,
+    "M": 27,
+    "W": 47,
+    "K": 48,
+    "R": 51,
+    "D": 4
+  },
+  "transformations": {
+    "records_with_alignment_gaps_removed": 2327
+  },
+  "pre_conflict_accepted": 8143,
+  "cross_species_conflicting_sequence_groups": 23,
+  "cross_species_conflicting_sample_ids": 0,
+  "accepted_records": 8059,
+  "excluded_records": 1708,
+  "exclusion_reason_counts": {
+    "unresolved_species_label": 1338,
+    "length_outside_bounds": 47,
+    "excess_ambiguity": 272,
+    "cross_species_exact_sequence_conflict": 84
+  },
+  "accepted_species": 1821,
+  "accepted_genera": 934,
+  "unique_sequence_groups": 6588,
+  "species_with_at_least_3_unique_groups": 966,
+  "notes": [
+    "Genus is derived from the first token of the supplied binomial; no new taxonomic validation is claimed.",
+    "Gap removal restores ungapped source sequences; original source bytes remain unchanged.",
+    "Exact cross-species conflicts are quarantined; this reduces benchmark ambiguity and must be reported.",
+    "No independent re-sequencing, marker verification, contamination or translation-based validation has been performed."
+  ]
+}

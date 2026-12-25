@@ -1,0 +1,40 @@
+{
+  "protocol_version": 1,
+  "stage": 3,
+  "seed": 2026120701,
+  "development_scope": "Exploratory follow-up after stage-two validation error inspection; replay is not independent validation.",
+  "calibration_sources": "Stage-two calibration fold only, plus species-masked views of calibration known queries whose genus has another reference species.",
+  "masking": "Remove every hit belonging to the query species from the complete recorded BLAST hit pool; retain original-database E-value filtering and bit scores. No new search database is claimed.",
+  "identity_grid_percent": [
+    95.0,
+    97.0,
+    98.0,
+    99.0,
+    99.5,
+    100.0
+  ],
+  "coverage_grid_fraction": [
+    0.8,
+    0.9,
+    0.95
+  ],
+  "species_margin_grid_fraction": [
+    0.0,
+    0.01,
+    0.03,
+    0.05,
+    0.1
+  ],
+  "minimum_known_calibration_correct_rate": 0.95,
+  "selection_objective": "0.5*macro_species_known_correct + 0.25*macro_species_real_unknown_rejection + 0.25*macro_species_masked_unknown_rejection",
+  "tie_break": "Higher known correct assignment, then smaller margin, identity and coverage thresholds.",
+  "tie_guard": "Always withhold species assignment on cross-species equal top bit scores, regardless of the selected numeric margin threshold.",
+  "genus_output": "A shared genus among tied candidates is evidence for review only; no validated genus assignment.",
+  "methods": [
+    "stage2_fixed",
+    "tie_guard",
+    "hard_fixed",
+    "hard_evidence"
+  ],
+  "final_test_policy": "Final test queries and labels are not used. Stage-one/two artifacts are read-only and preserved."
+}

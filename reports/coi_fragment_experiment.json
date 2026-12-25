@@ -1,0 +1,209 @@
+{
+  "reference_version": "coi-expanded-v1",
+  "snapshot_sha256": "b6652a84953c4605d237dc9d01b8f67434ec704099465e6e1b093fce395194fd",
+  "external_fasta_sha256": "b1caeb449dc47888a4782cd2a7795bcbae47470805552e92ad2f6c4971f61bed",
+  "external_samples": 11,
+  "lengths_bp": [
+    50,
+    100,
+    150,
+    200,
+    300,
+    400
+  ],
+  "window_step_bp": 25,
+  "minimum_alignment_coverage_percent": 90,
+  "evaluations": 1319,
+  "by_pair_length_and_site_coverage": [
+    {
+      "pair": "Salmo salar / Oncorhynchus mykiss",
+      "length_group": 50,
+      "any_site": true,
+      "fragments": 131,
+      "correct": 128,
+      "wrong": 0,
+      "tie": 0,
+      "insufficient_coverage": 3
+    },
+    {
+      "pair": "Salmo salar / Oncorhynchus mykiss",
+      "length_group": 100,
+      "any_site": true,
+      "fragments": 121,
+      "correct": 119,
+      "wrong": 0,
+      "tie": 0,
+      "insufficient_coverage": 2
+    },
+    {
+      "pair": "Salmo salar / Oncorhynchus mykiss",
+      "length_group": 150,
+      "any_site": true,
+      "fragments": 111,
+      "correct": 110,
+      "wrong": 0,
+      "tie": 0,
+      "insufficient_coverage": 1
+    },
+    {
+      "pair": "Salmo salar / Oncorhynchus mykiss",
+      "length_group": 200,
+      "any_site": true,
+      "fragments": 101,
+      "correct": 101,
+      "wrong": 0,
+      "tie": 0,
+      "insufficient_coverage": 0
+    },
+    {
+      "pair": "Salmo salar / Oncorhynchus mykiss",
+      "length_group": 300,
+      "any_site": true,
+      "fragments": 81,
+      "correct": 81,
+      "wrong": 0,
+      "tie": 0,
+      "insufficient_coverage": 0
+    },
+    {
+      "pair": "Salmo salar / Oncorhynchus mykiss",
+      "length_group": 400,
+      "any_site": true,
+      "fragments": 61,
+      "correct": 61,
+      "wrong": 0,
+      "tie": 0,
+      "insufficient_coverage": 0
+    },
+    {
+      "pair": "Salmo salar / Oncorhynchus mykiss",
+      "length_group": "full",
+      "any_site": true,
+      "fragments": 5,
+      "correct": 5,
+      "wrong": 0,
+      "tie": 0,
+      "insufficient_coverage": 0
+    },
+    {
+      "pair": "Thunnus albacares / Thunnus obesus",
+      "length_group": 50,
+      "any_site": true,
+      "fragments": 16,
+      "correct": 14,
+      "wrong": 0,
+      "tie": 2,
+      "insufficient_coverage": 0
+    },
+    {
+      "pair": "Thunnus albacares / Thunnus obesus",
+      "length_group": 50,
+      "any_site": false,
+      "fragments": 137,
+      "correct": 4,
+      "wrong": 0,
+      "tie": 131,
+      "insufficient_coverage": 2
+    },
+    {
+      "pair": "Thunnus albacares / Thunnus obesus",
+      "length_group": 100,
+      "any_site": true,
+      "fragments": 28,
+      "correct": 24,
+      "wrong": 0,
+      "tie": 4,
+      "insufficient_coverage": 0
+    },
+    {
+      "pair": "Thunnus albacares / Thunnus obesus",
+      "length_group": 100,
+      "any_site": false,
+      "fragments": 113,
+      "correct": 8,
+      "wrong": 0,
+      "tie": 104,
+      "insufficient_coverage": 1
+    },
+    {
+      "pair": "Thunnus albacares / Thunnus obesus",
+      "length_group": 150,
+      "any_site": true,
+      "fragments": 40,
+      "correct": 34,
+      "wrong": 0,
+      "tie": 6,
+      "insufficient_coverage": 0
+    },
+    {
+      "pair": "Thunnus albacares / Thunnus obesus",
+      "length_group": 150,
+      "any_site": false,
+      "fragments": 89,
+      "correct": 9,
+      "wrong": 0,
+      "tie": 79,
+      "insufficient_coverage": 1
+    },
+    {
+      "pair": "Thunnus albacares / Thunnus obesus",
+      "length_group": 200,
+      "any_site": true,
+      "fragments": 52,
+      "correct": 44,
+      "wrong": 0,
+      "tie": 8,
+      "insufficient_coverage": 0
+    },
+    {
+      "pair": "Thunnus albacares / Thunnus obesus",
+      "length_group": 200,
+      "any_site": false,
+      "fragments": 65,
+      "correct": 9,
+      "wrong": 0,
+      "tie": 55,
+      "insufficient_coverage": 1
+    },
+    {
+      "pair": "Thunnus albacares / Thunnus obesus",
+      "length_group": 300,
+      "any_site": true,
+      "fragments": 72,
+      "correct": 61,
+      "wrong": 0,
+      "tie": 11,
+      "insufficient_coverage": 0
+    },
+    {
+      "pair": "Thunnus albacares / Thunnus obesus",
+      "length_group": 300,
+      "any_site": false,
+      "fragments": 21,
+      "correct": 8,
+      "wrong": 0,
+      "tie": 13,
+      "insufficient_coverage": 0
+    },
+    {
+      "pair": "Thunnus albacares / Thunnus obesus",
+      "length_group": 400,
+      "any_site": true,
+      "fragments": 69,
+      "correct": 58,
+      "wrong": 0,
+      "tie": 11,
+      "insufficient_coverage": 0
+    },
+    {
+      "pair": "Thunnus albacares / Thunnus obesus",
+      "length_group": "full",
+      "any_site": true,
+      "fragments": 6,
+      "correct": 6,
+      "wrong": 0,
+      "tie": 0,
+      "insufficient_coverage": 0
+    }
+  ]
+}

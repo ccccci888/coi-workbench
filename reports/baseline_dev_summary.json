@@ -1,0 +1,24 @@
+{
+  "evaluation_scope": "development baseline only; final test partitions not evaluated",
+  "partitions": {
+    "dev_known": {
+      "queries": 80,
+      "matched_queries": 80,
+      "correct_species": 80,
+      "correct_genus": 80,
+      "top_score_species_ties": 0,
+      "elapsed_search_seconds": 11.038885,
+      "top1_species_accuracy": 1.0,
+      "top1_genus_accuracy": 1.0
+    },
+    "dev_unknown": {
+      "queries": 52,
+      "matched_queries": 52,
+      "correct_species": 0,
+      "correct_genus": 24,
+      "top_score_species_ties": 5,
+      "elapsed_search_seconds": 7.447957,
+      "false_species_assignment_rate": 1.0
+    }
+  }
+}

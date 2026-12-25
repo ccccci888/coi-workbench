@@ -1,0 +1,1042 @@
+{
+  "source_note": "FishBase 24.07 的物种、异名和俗名表，以及逐条列出的馆藏与分类资料。中文名称转为简体。简介按来源中的事实转述。FishBase 数据来源采用 CC BY-NC 4.0。",
+  "species": {
+    "Aldrovandia affinis": {
+      "zh": "异鳞海蜴鱼",
+      "intro": "属海蜴鱼科，在靠近海底的水层活动，资料记录水深约 730–2560 米。",
+      "sources": [
+        {
+          "label": "台湾鱼类资料库",
+          "url": "https://fishdb.sinica.edu.tw/mobi/family.php?id=F072"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/7502"
+        }
+      ],
+      "fishbase_main_ref": 4448,
+      "fishbase_depth_ref": 3974
+    },
+    "Aldrovandia phalacra": {
+      "zh": "裸头海蜴鱼",
+      "intro": "属海蜴鱼科，在靠近海底的水层活动，资料记录水深约 500–2300 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/9012"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/9012"
+        }
+      ],
+      "fishbase_main_ref": 4448,
+      "fishbase_depth_ref": 4448
+    },
+    "Antigonia rubescens": {
+      "zh": "红菱鲷",
+      "intro": "属菱鲷科，在靠近海底的水层活动，资料记录水深约 50–750 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/7651"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/7651"
+        }
+      ],
+      "fishbase_main_ref": 5978,
+      "fishbase_depth_ref": 58302
+    },
+    "Antigonia rubicunda": {
+      "zh": "绯菱鲷",
+      "intro": "属菱鲷科，栖息于较深水域的底层，资料记录水深约 125–340 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/59079"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/59079"
+        }
+      ],
+      "fishbase_main_ref": 7300,
+      "fishbase_depth_ref": 44983
+    },
+    "Apristurus ampliceps": {
+      "zh": null,
+      "intro": "属 Pentanchidae 科，栖息于较深水域的底层，资料记录水深约 800–1503 米。",
+      "sources": [
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/64118"
+        }
+      ],
+      "fishbase_main_ref": 76941,
+      "fishbase_depth_ref": 76941
+    },
+    "Apristurus sinensis": {
+      "zh": "中华光尾鲨",
+      "intro": "属 Pentanchidae 科，栖息于较深水域的底层。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/783"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/783"
+        }
+      ],
+      "fishbase_main_ref": 244
+    },
+    "Arnoglossus fisoni": {
+      "zh": "法氏羊舌鲆",
+      "intro": "属鲆科，栖息于海底附近，资料记录水深约 26–50 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/15541"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/15541"
+        }
+      ],
+      "fishbase_main_ref": 9824,
+      "fishbase_depth_ref": 9824
+    },
+    "Atelomycterus fasciatus": {
+      "zh": "条纹斑鲨",
+      "intro": "属 Atelomycteridae 科，栖息于海底附近，资料记录水深约 27–122 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/54004"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/54004"
+        }
+      ],
+      "fishbase_main_ref": 11146,
+      "fishbase_depth_ref": 11146
+    },
+    "Atule mate": {
+      "zh": "游鳍叶鲹",
+      "intro": "属鲹科，在礁区活动，资料记录水深约 1–80 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/1893"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/1893"
+        }
+      ],
+      "fishbase_main_ref": 7300,
+      "fishbase_depth_ref": 58302
+    },
+    "Bassanago bulbiceps": {
+      "zh": "宽头皮须康吉鳗",
+      "intro": "属康吉鳗科，栖息于较深水域的底层，资料记录水深约 270–1100 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/13968"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/13968"
+        }
+      ],
+      "fishbase_main_ref": 9563,
+      "fishbase_depth_ref": 9563
+    },
+    "Bathyraja eatonii": {
+      "zh": "伊氏深海鳐",
+      "intro": "属 Arhynchobatidae 科，栖息于海底附近。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/6948"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/6948"
+        }
+      ],
+      "fishbase_main_ref": 27314
+    },
+    "Borostomias antarcticus": {
+      "zh": "南极掠食巨口鱼",
+      "intro": "属巨口鱼科，栖息于较深水域的底层，资料记录水深约 300–2630 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/5098"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/5098"
+        }
+      ],
+      "fishbase_main_ref": 2802,
+      "fishbase_depth_ref": 5169
+    },
+    "Caranx ignobilis": {
+      "zh": "珍鲹",
+      "intro": "属鲹科，在礁区活动，资料记录水深约 10–188 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/1895"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/1895"
+        }
+      ],
+      "fishbase_main_ref": 7300,
+      "fishbase_depth_ref": 58302
+    },
+    "Carcharhinus melanopterus": {
+      "zh": "乌翅真鲨",
+      "intro": "属于真鲨科，常见于印度洋至太平洋的浅水礁区，鳍尖通常带有黑色斑纹。",
+      "sources": [
+        {
+          "label": "台湾鱼类资料库",
+          "url": "https://fishdb.sinica.edu.tw/taxon/383077-fishdb"
+        }
+      ]
+    },
+    "Carcharodon carcharias": {
+      "zh": "噬人鲨",
+      "intro": "俗称大白鲨，属于鼠鲨科，分布于世界多处温带及亚热带海域。",
+      "sources": [
+        {
+          "label": "台湾鱼类资料库",
+          "url": "https://fishdb.sinica.edu.tw/taxon/383125-fishdb"
+        }
+      ]
+    },
+    "Centroberyx australis": {
+      "zh": "澳洲拟棘鲷",
+      "intro": "属金眼鲷科，在靠近海底的水层活动，资料记录水深约 80–300 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/56146"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/56146"
+        }
+      ],
+      "fishbase_main_ref": 33839,
+      "fishbase_depth_ref": 33839
+    },
+    "Centroberyx lineatus": {
+      "zh": "线纹拟棘鲷",
+      "intro": "属金眼鲷科，在靠近海底的水层活动，资料记录水深约 15–280 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/14133"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/14133"
+        }
+      ],
+      "fishbase_main_ref": 9563,
+      "fishbase_depth_ref": 9563
+    },
+    "Chrysophrys auratus": {
+      "zh": "金赤鲷",
+      "intro": "属鲷科，在礁区活动，资料记录水深约 0–200 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/6426"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/6426"
+        }
+      ],
+      "source_scientific_name": "Pagrus auratus",
+      "fishbase_main_ref": 28569,
+      "fishbase_depth_ref": 28569
+    },
+    "Coryphaena hippurus": {
+      "zh": "鲯鳅",
+      "intro": "也叫鬼头刀，属于鲯鳅科，常在暖水海域的表层活动。",
+      "sources": [
+        {
+          "label": "台湾鱼类资料库",
+          "url": "https://fishdb.sinica.edu.tw/chi/species.php?id=381638"
+        }
+      ]
+    },
+    "Coryphaenoides serrulatus": {
+      "zh": "新西兰突吻鳕",
+      "intro": "属长尾鳕科，栖息于较深水域的底层，资料记录水深约 540–2070 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/8480"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/8480"
+        }
+      ],
+      "fishbase_main_ref": 1371,
+      "fishbase_depth_ref": 1371
+    },
+    "Dentex carpenteri": {
+      "zh": null,
+      "intro": "属鲷科，在礁区活动，资料记录水深约 200–215 米。",
+      "sources": [
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/68715"
+        }
+      ],
+      "fishbase_main_ref": 101630,
+      "fishbase_depth_ref": 101630
+    },
+    "Engyprosopon latifrons": {
+      "zh": "宽额短额鲆",
+      "intro": "属鲆科，栖息于海底附近，资料记录水深约 37–68 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/15569"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/15569"
+        }
+      ],
+      "fishbase_main_ref": 9824,
+      "fishbase_depth_ref": 9824
+    },
+    "Etmopterus granulosus": {
+      "zh": "南方乌鲨",
+      "intro": "属 Etmopteridae 科，在外海水层活动，资料记录水深约 220–1620 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/679"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/679"
+        }
+      ],
+      "fishbase_main_ref": 247,
+      "fishbase_depth_ref": 44037
+    },
+    "Fistularia petimba": {
+      "zh": "鳞烟管鱼",
+      "intro": "属烟管鱼科，在礁区活动，资料记录水深约 10–200 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/3276"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/3276"
+        }
+      ],
+      "fishbase_main_ref": 6557,
+      "fishbase_depth_ref": 9563
+    },
+    "Grammatobothus pennatus": {
+      "zh": "羽双线鲆",
+      "intro": "属鲆科，栖息于海底附近，资料记录水深约 80–93 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/11238"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/11238"
+        }
+      ],
+      "fishbase_main_ref": 6771,
+      "fishbase_depth_ref": 86942
+    },
+    "Helicolenus barathri": {
+      "zh": "巴氏无鳔鲉",
+      "intro": "属 Sebastidae 科，栖息于较深水域的底层。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/47428"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/47428"
+        }
+      ],
+      "fishbase_main_ref": 5755
+    },
+    "Helicolenus percoides": {
+      "zh": "新西兰无鳔鲉",
+      "intro": "属 Sebastidae 科，栖息于海底附近，资料记录水深约 50–750 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/14309"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/14309"
+        }
+      ],
+      "fishbase_main_ref": 6390,
+      "fishbase_depth_ref": 6390
+    },
+    "Heniochus diphreutes": {
+      "zh": "多棘马夫鱼",
+      "intro": "属蝴蝶鱼科，在礁区活动，资料记录水深约 5–210 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/7769"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/7769"
+        }
+      ],
+      "fishbase_main_ref": 1602,
+      "fishbase_depth_ref": 9710
+    },
+    "Herklotsichthys lippa": {
+      "zh": "利帕似青鳞鱼",
+      "intro": "属 Dorosomatidae 科，在近海水层活动。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/1496"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/1496"
+        }
+      ],
+      "fishbase_main_ref": 7300
+    },
+    "Hyporthodus ergastularius": {
+      "zh": "灰带石斑鱼",
+      "intro": "属石斑鱼科，栖息于海底附近，资料记录水深约 15–370 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/7342"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/7342"
+        }
+      ],
+      "fishbase_main_ref": 83414,
+      "fishbase_depth_ref": 5222
+    },
+    "Inegocia harrisii": {
+      "zh": "哈氏瞳鲬",
+      "intro": "属鲬科，栖息于海底附近，资料记录水深约 8–64 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/10778"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/10778"
+        }
+      ],
+      "fishbase_main_ref": 3132,
+      "fishbase_depth_ref": 9790
+    },
+    "Inegocia japonica": {
+      "zh": "日本瞳鲬",
+      "intro": "属鲬科，栖息于海底附近，资料记录水深约 7–85 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/10335"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/10335"
+        }
+      ],
+      "fishbase_main_ref": 3476,
+      "fishbase_depth_ref": 9790
+    },
+    "Kaiwarinus equula": {
+      "zh": "高体若鲹",
+      "intro": "属鲹科，在礁区活动，资料记录水深约 60–226 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/1920"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/1920"
+        }
+      ],
+      "fishbase_main_ref": 7300,
+      "fishbase_depth_ref": 89467
+    },
+    "Katsuwonus pelamis": {
+      "zh": "鲣",
+      "intro": "也叫正鲣，属于鲭科，是常在外海表层成群活动的鱼类。",
+      "sources": [
+        {
+          "label": "台湾鱼类资料库",
+          "url": "https://fishdb.sinica.edu.tw/taxon/382489-fishdb"
+        }
+      ]
+    },
+    "Lutjanus carponotatus": {
+      "zh": "纵带笛鲷",
+      "intro": "属笛鲷科，在礁区活动，资料记录水深约 1–80 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/1424"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/1424"
+        }
+      ],
+      "fishbase_main_ref": 55,
+      "fishbase_depth_ref": 9710
+    },
+    "Malakichthys barbatus": {
+      "zh": null,
+      "intro": "属 Malakichthyidae 科，在较深水域的水层活动，资料记录水深约 100–600 米。",
+      "sources": [
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/58590"
+        }
+      ],
+      "fishbase_main_ref": 40964,
+      "fishbase_depth_ref": 40964
+    },
+    "Meuschenia freycineti": {
+      "zh": "斑头似马面鲀",
+      "intro": "属单棘鲀科，栖息于海底附近，资料记录水深约 1–100 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/14544"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/14544"
+        }
+      ],
+      "fishbase_main_ref": 9563,
+      "fishbase_depth_ref": 9563
+    },
+    "Meuschenia scabra": {
+      "zh": "粗皮似马面鲀",
+      "intro": "单棘鲀科海鱼，见于澳大利亚和新西兰附近。鱼鳞上的细小棘刺使体表看起来像绒布。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/13139"
+        },
+        {
+          "label": "澳大利亚鱼类图鉴",
+          "url": "https://fishesofaustralia.net.au/home/species/809"
+        }
+      ]
+    },
+    "Nansenia antarctica": {
+      "zh": "南极南氏鱼",
+      "intro": "属 Microstomatidae 科，在较深水域的水层活动，资料记录水深约 0–4145 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/6959"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/6959"
+        }
+      ],
+      "fishbase_main_ref": 5001,
+      "fishbase_depth_ref": 58018
+    },
+    "Nemadactylus macropterus": {
+      "zh": null,
+      "intro": "属 Latridae 科，栖息于海底附近，资料记录水深约 22–450 米。",
+      "sources": [
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/10106"
+        }
+      ],
+      "fishbase_main_ref": 6390,
+      "fishbase_depth_ref": 58489
+    },
+    "Notolepis coatsi": {
+      "zh": null,
+      "intro": "魣蜥鱼类，属于 Paralepididae。澳大利亚南极数据中心记录其分布于南极及南大洋海域。",
+      "sources": [
+        {
+          "label": "澳大利亚南极数据中心",
+          "url": "https://data.aad.gov.au/aadc/biodiversity/taxon_profile.cfm?taxon_id=102890"
+        }
+      ]
+    },
+    "Ostorhinchus bryx": {
+      "zh": null,
+      "intro": "属天竺鲷科，在礁区活动，资料记录水深约 14–155 米。",
+      "sources": [
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/57868"
+        }
+      ],
+      "fishbase_main_ref": 37393,
+      "fishbase_depth_ref": 37393
+    },
+    "Parastromateus niger": {
+      "zh": "乌鲳",
+      "intro": "属鲹科，在礁区活动，资料记录水深约 15–105 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/1947"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/1947"
+        }
+      ],
+      "fishbase_main_ref": 7300,
+      "fishbase_depth_ref": 12260
+    },
+    "Pegasus tetrabelos": {
+      "zh": null,
+      "intro": "属海蛾鱼科，栖息于海底附近，资料记录水深约 10–45 米。",
+      "sources": [
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/68652"
+        }
+      ],
+      "fishbase_main_ref": 117113,
+      "fishbase_depth_ref": 117113
+    },
+    "Pentapodus paradiseus": {
+      "zh": "长尾锥齿鲷",
+      "intro": "属金线鱼科，在礁区活动，资料记录水深约 10–70 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/5870"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/5870"
+        }
+      ],
+      "fishbase_main_ref": 3810,
+      "fishbase_depth_ref": 90102
+    },
+    "Platax batavianus": {
+      "zh": "印尼燕鱼",
+      "intro": "属白鲳科，在礁区活动，资料记录水深约 5–40 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/10547"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/10547"
+        }
+      ],
+      "fishbase_main_ref": 3131,
+      "fishbase_depth_ref": 90102
+    },
+    "Plectranthias ferrugineus": {
+      "zh": null,
+      "intro": "属 Anthiadidae 科，栖息于海底附近，资料记录水深约 95–109 米。",
+      "sources": [
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/70040"
+        }
+      ],
+      "fishbase_main_ref": 123579,
+      "fishbase_depth_ref": 123579
+    },
+    "Plectranthias mcgroutheri": {
+      "zh": null,
+      "intro": "属 Anthiadidae 科，栖息于海底附近，资料记录水深约 166–202 米。",
+      "sources": [
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/70042"
+        }
+      ],
+      "fishbase_main_ref": 123579,
+      "fishbase_depth_ref": 123579
+    },
+    "Poecilopsetta plinthus": {
+      "zh": "大鳞瓦鲽",
+      "intro": "属 Poecilopsettidae 科，栖息于海底附近，资料记录水深约 60–400 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/15180"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/15180"
+        }
+      ],
+      "fishbase_main_ref": 9792,
+      "fishbase_depth_ref": 9792
+    },
+    "Pristipomoides multidens": {
+      "zh": "多牙紫鱼",
+      "intro": "属笛鲷科，栖息于海底附近，资料记录水深约 40–350 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/208"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/208"
+        }
+      ],
+      "fishbase_main_ref": 55,
+      "fishbase_depth_ref": 9821
+    },
+    "Psettina senta": {
+      "zh": null,
+      "intro": "属鲆科，栖息于海底附近，资料记录水深约 140–333 米。",
+      "sources": [
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/54942"
+        }
+      ],
+      "fishbase_main_ref": 33373,
+      "fishbase_depth_ref": 33373
+    },
+    "Pseudanthias rubrolineatus": {
+      "zh": "红纹拟花鮨",
+      "intro": "属 Anthiadidae 科，栖息于较深水域的底层，资料记录水深约 60–400 米。",
+      "sources": [
+        {
+          "label": "冲绳美丽海水族馆",
+          "url": "https://www.oki-churaumi.jp/fishbook/1497665015/"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/61257"
+        }
+      ],
+      "fishbase_main_ref": 48242,
+      "fishbase_depth_ref": 46206
+    },
+    "Pseudocaranx wrighti": {
+      "zh": "沙拟鲹",
+      "intro": "属鲹科，在近海水层活动。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/1949"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/1949"
+        }
+      ],
+      "fishbase_main_ref": 7300
+    },
+    "Pseudophycis barbata": {
+      "zh": "南澳拟褐鳕",
+      "intro": "属褐鳕科，栖息于海底附近，资料记录水深约 0–300 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/2021"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/2021"
+        }
+      ],
+      "fishbase_main_ref": 1371
+    },
+    "Pseudophycis palmata": {
+      "zh": null,
+      "intro": "褐鳕科海鱼，见于澳大利亚南部沿海。英文俗名为 Australian red cod。",
+      "sources": [
+        {
+          "label": "澳大利亚鱼类图鉴",
+          "url": "https://fishesofaustralia.net.au/Home/species/2854"
+        }
+      ]
+    },
+    "Repomucenus sublaevis": {
+      "zh": null,
+      "intro": "䲗科底栖鱼，见于澳大利亚北部附近的沙质海底。粮农组织图鉴记录的水深从岸边到约 38 米。",
+      "sources": [
+        {
+          "label": "联合国粮农组织鱼类图鉴",
+          "url": "https://www.fao.org/4/y0870e/y0870e23.pdf#page=1"
+        },
+        {
+          "label": "澳大利亚鱼类图鉴",
+          "url": "https://fishesofaustralia.net.au/Home/species/4123"
+        }
+      ]
+    },
+    "Rexea prometheoides": {
+      "zh": "短蛇鲭",
+      "intro": "属蛇鲭科，在靠近海底的水层活动，资料记录水深约 135–540 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/7697"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/7697"
+        }
+      ],
+      "fishbase_main_ref": 6181,
+      "fishbase_depth_ref": 9784
+    },
+    "Rhizoprionodon acutus": {
+      "zh": "尖吻斜锯牙鲨",
+      "intro": "属真鲨科，在靠近海底的水层活动，资料记录水深约 1–200 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/899"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/899"
+        }
+      ],
+      "fishbase_main_ref": 244,
+      "fishbase_depth_ref": 244
+    },
+    "Rhynchobatus australiae": {
+      "zh": "澳洲尖犁头鳐",
+      "intro": "属尖犁头鳐科，栖息于海底附近，资料记录水深约 0–60 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/15380"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/15380"
+        }
+      ],
+      "fishbase_main_ref": 9915,
+      "fishbase_depth_ref": 106604
+    },
+    "Rhynchobatus palpebratus": {
+      "zh": "瞬眼龙纹鲼",
+      "intro": "属尖犁头鳐科，栖息于海底附近，资料记录水深约 5–61 米。",
+      "sources": [
+        {
+          "label": "台湾鱼类资料库",
+          "url": "https://fishdb.sinica.edu.tw/taxalist/taiwan?f%5B0%5D=attrs_taxon_type%3A%22%E7%B6%93%E6%BF%9F%E6%80%A7%E7%89%A9%E7%A8%AE%22&f%5B1%5D=attrs_taxon_type%3A%22%E9%A3%9F%E7%94%A8%E9%AD%9A%E9%A1%9E%22&f%5B2%5D=taxon_habitat_ss%3A%22%E7%A0%82%E6%B3%A5%E5%BA%95%22&f%5B3%5D=taxon_habitat_aq_ss%3A%22%E6%B5%B7%E6%B0%B4%22&order=solr_document_2&page=2&sort=asc"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/64134"
+        }
+      ],
+      "fishbase_main_ref": 76954,
+      "fishbase_depth_ref": 76954
+    },
+    "Sardinops sagax": {
+      "zh": "南美拟沙丁鱼",
+      "intro": "属 Alosidae 科，在近海水层活动，资料记录水深约 0–200 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/1477"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/1477"
+        }
+      ],
+      "fishbase_main_ref": 188,
+      "fishbase_depth_ref": 188
+    },
+    "Scomberomorus commerson": {
+      "zh": "康氏马鲛",
+      "intro": "属鲭科，在近海水层活动，资料记录水深约 10–70 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/121"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/121"
+        }
+      ],
+      "fishbase_main_ref": 168,
+      "fishbase_depth_ref": 12260
+    },
+    "Scorpis lineolata": {
+      "zh": "线纹蝎鱼",
+      "intro": "属 Scorpididae 科，在礁区活动，资料记录水深约 1–30 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/27504"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/27504"
+        }
+      ],
+      "fishbase_main_ref": 9002,
+      "fishbase_depth_ref": 9002
+    },
+    "Siganus fuscescens": {
+      "zh": "褐篮子鱼",
+      "intro": "属篮子鱼科，在礁区活动，资料记录水深约 1–50 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/4616"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/4616"
+        }
+      ],
+      "fishbase_main_ref": 1419,
+      "fishbase_depth_ref": 9813
+    },
+    "Sirembo metachroma": {
+      "zh": "柔软仙鼬鳚",
+      "intro": "属鼬鳚科，在靠近海底的水层活动。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/24954"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/24954"
+        }
+      ],
+      "fishbase_main_ref": 34024
+    },
+    "Synaphobranchus affinis": {
+      "zh": "长鳍合鳃鳗",
+      "intro": "合鳃鳗科深海鱼，栖息地包括沙泥质海底。台湾鱼类资料库记录的栖息深度约 290–2,400 米。",
+      "sources": [
+        {
+          "label": "台湾鱼类资料库",
+          "url": "https://fishdb.sinica.edu.tw/chi/species.php?gen=Synaphobranchus&spe=affinis"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/7476"
+        }
+      ],
+      "fishbase_main_ref": 26895,
+      "fishbase_depth_ref": 50610
+    },
+    "Synaphobranchus brevidorsalis": {
+      "zh": "短背鳍合鳃鳗",
+      "intro": "合鳃鳗科深海鱼，在沙泥质海底附近活动。台湾鱼类资料库记录的栖息深度约 900–3,000 米。",
+      "sources": [
+        {
+          "label": "台湾鱼类资料库",
+          "url": "https://fishdb.sinica.edu.tw/taxon/383553-fishdb"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/22585"
+        }
+      ],
+      "fishbase_main_ref": 26895,
+      "fishbase_depth_ref": 26895
+    },
+    "Trachurus novaezelandiae": {
+      "zh": "新西兰竹䇲鱼",
+      "intro": "属鲹科，在外海水层活动，资料记录水深约 22–500 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/1979"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/1979"
+        }
+      ],
+      "fishbase_main_ref": 7300,
+      "fishbase_depth_ref": 58489
+    },
+    "Turrum coeruleopinnatum": {
+      "zh": "青羽若鲹",
+      "intro": "属鲹科，在礁区活动，资料记录水深约 1–60 米。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/1924"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/1924"
+        }
+      ],
+      "fishbase_main_ref": 7300,
+      "fishbase_depth_ref": 86942
+    },
+    "Turrum fulvoguttatum": {
+      "zh": "黄点若鲹",
+      "intro": "属鲹科，在礁区活动。",
+      "sources": [
+        {
+          "label": "FishBase 中文名",
+          "url": "https://www.fishbase.se/ComNames/1926"
+        },
+        {
+          "label": "FishBase 物种资料",
+          "url": "https://www.fishbase.se/summary/1926"
+        }
+      ],
+      "fishbase_main_ref": 7300
+    }
+  }
+}

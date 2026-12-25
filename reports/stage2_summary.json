@@ -1,0 +1,359 @@
+{
+  "scope": "Development internal validation only; final test partitions remain unevaluated",
+  "protocol": {
+    "protocol_version": 1,
+    "seed": 2026120602,
+    "fragment_lengths_bp": [
+      100,
+      200,
+      400
+    ],
+    "substitution_rates": [
+      0.0,
+      0.01,
+      0.03
+    ],
+    "include_full_clean": true,
+    "windows_per_length_per_parent": 1,
+    "known_calibration_fraction": 0.5,
+    "unknown_calibration_species_per_stratum": 3,
+    "identity_grid_percent": [
+      95.0,
+      97.0,
+      98.0,
+      99.0,
+      99.5,
+      100.0
+    ],
+    "coverage_grid_fraction": [
+      0.8,
+      0.9,
+      0.95
+    ],
+    "species_margin_grid_fraction": [
+      0.0,
+      0.01,
+      0.03,
+      0.05,
+      0.1
+    ],
+    "length_bin_upper_bounds_bp": [
+      150,
+      300
+    ],
+    "adaptive_min_calibration_gain": 0.02,
+    "bootstrap_replicates": 1000,
+    "selection_objective": "0.5 * macro_species_known_correct_assignment_rate + 0.5 * (1 - macro_species_unknown_false_assignment_rate)",
+    "tie_break": "higher known correct assignment, then smaller margin, identity, and coverage thresholds",
+    "scope": "Only reference, dev_known and dev_unknown are loaded. Final test partitions are not evaluated.",
+    "simulation_limits": "One random window per length. Substitutions only, nested 1% and 3% masks; no indels or instrument quality model. Descendants remain with their parent."
+  },
+  "fold_counts": {
+    "calibration": {
+      "queries": 720,
+      "parents": 72,
+      "known_species": 40,
+      "unknown_species": 6,
+      "unknown_strata_species": {
+        "congeneric_unknown": 3,
+        "novel_genus_unknown": 3
+      }
+    },
+    "validation": {
+      "queries": 600,
+      "parents": 60,
+      "known_species": 40,
+      "unknown_species": 4,
+      "unknown_strata_species": {
+        "congeneric_unknown": 2,
+        "novel_genus_unknown": 2
+      }
+    }
+  },
+  "total_simulated_and_original_queries": 1320,
+  "shared_derived_sequence_groups_across_folds": 0,
+  "search_elapsed_seconds": 41.881216,
+  "results": {
+    "top1": {
+      "calibration": {
+        "queries": 720,
+        "parents": 72,
+        "known_queries": 400,
+        "unknown_queries": 320,
+        "known_species": 40,
+        "unknown_species": 6,
+        "known_correct_assignments": 400,
+        "known_wrong_assignments": 0,
+        "known_assigned_queries": 400,
+        "unknown_false_assignments": 320,
+        "known_correct_assignment_rate_micro": 1.0,
+        "known_correct_assignment_rate_macro_species": 1.0,
+        "known_assignment_coverage_macro_species": 1.0,
+        "known_assigned_accuracy_micro": 1.0,
+        "unknown_false_assignment_rate_micro": 1.0,
+        "unknown_false_assignment_rate_macro_species": 1.0,
+        "balanced_utility": 0.5,
+        "unknown_false_assignment_by_stratum_macro_species": {
+          "congeneric_unknown": 1.0,
+          "novel_genus_unknown": 1.0
+        }
+      },
+      "validation": {
+        "queries": 600,
+        "parents": 60,
+        "known_queries": 400,
+        "unknown_queries": 200,
+        "known_species": 40,
+        "unknown_species": 4,
+        "known_correct_assignments": 397,
+        "known_wrong_assignments": 3,
+        "known_assigned_queries": 400,
+        "unknown_false_assignments": 200,
+        "known_correct_assignment_rate_micro": 0.9925,
+        "known_correct_assignment_rate_macro_species": 0.9925,
+        "known_assignment_coverage_macro_species": 1.0,
+        "known_assigned_accuracy_micro": 0.9925,
+        "unknown_false_assignment_rate_micro": 1.0,
+        "unknown_false_assignment_rate_macro_species": 1.0,
+        "balanced_utility": 0.4962500000000001,
+        "unknown_false_assignment_by_stratum_macro_species": {
+          "congeneric_unknown": 1.0,
+          "novel_genus_unknown": 1.0
+        }
+      }
+    },
+    "fixed": {
+      "calibration": {
+        "queries": 720,
+        "parents": 72,
+        "known_queries": 400,
+        "unknown_queries": 320,
+        "known_species": 40,
+        "unknown_species": 6,
+        "known_correct_assignments": 400,
+        "known_wrong_assignments": 0,
+        "known_assigned_queries": 400,
+        "unknown_false_assignments": 0,
+        "known_correct_assignment_rate_micro": 1.0,
+        "known_correct_assignment_rate_macro_species": 1.0,
+        "known_assignment_coverage_macro_species": 1.0,
+        "known_assigned_accuracy_micro": 1.0,
+        "unknown_false_assignment_rate_micro": 0.0,
+        "unknown_false_assignment_rate_macro_species": 0.0,
+        "balanced_utility": 1.0,
+        "unknown_false_assignment_by_stratum_macro_species": {
+          "congeneric_unknown": 0.0,
+          "novel_genus_unknown": 0.0
+        }
+      },
+      "validation": {
+        "queries": 600,
+        "parents": 60,
+        "known_queries": 400,
+        "unknown_queries": 200,
+        "known_species": 40,
+        "unknown_species": 4,
+        "known_correct_assignments": 393,
+        "known_wrong_assignments": 3,
+        "known_assigned_queries": 396,
+        "unknown_false_assignments": 38,
+        "known_correct_assignment_rate_micro": 0.9825,
+        "known_correct_assignment_rate_macro_species": 0.9825,
+        "known_assignment_coverage_macro_species": 0.99,
+        "known_assigned_accuracy_micro": 0.9924242424242424,
+        "unknown_false_assignment_rate_micro": 0.19,
+        "unknown_false_assignment_rate_macro_species": 0.29875,
+        "balanced_utility": 0.8418749999999999,
+        "unknown_false_assignment_by_stratum_macro_species": {
+          "congeneric_unknown": 0.5875,
+          "novel_genus_unknown": 0.01
+        }
+      }
+    },
+    "evidence": {
+      "calibration": {
+        "queries": 720,
+        "parents": 72,
+        "known_queries": 400,
+        "unknown_queries": 320,
+        "known_species": 40,
+        "unknown_species": 6,
+        "known_correct_assignments": 400,
+        "known_wrong_assignments": 0,
+        "known_assigned_queries": 400,
+        "unknown_false_assignments": 0,
+        "known_correct_assignment_rate_micro": 1.0,
+        "known_correct_assignment_rate_macro_species": 1.0,
+        "known_assignment_coverage_macro_species": 1.0,
+        "known_assigned_accuracy_micro": 1.0,
+        "unknown_false_assignment_rate_micro": 0.0,
+        "unknown_false_assignment_rate_macro_species": 0.0,
+        "balanced_utility": 1.0,
+        "unknown_false_assignment_by_stratum_macro_species": {
+          "congeneric_unknown": 0.0,
+          "novel_genus_unknown": 0.0
+        }
+      },
+      "validation": {
+        "queries": 600,
+        "parents": 60,
+        "known_queries": 400,
+        "unknown_queries": 200,
+        "known_species": 40,
+        "unknown_species": 4,
+        "known_correct_assignments": 393,
+        "known_wrong_assignments": 3,
+        "known_assigned_queries": 396,
+        "unknown_false_assignments": 38,
+        "known_correct_assignment_rate_micro": 0.9825,
+        "known_correct_assignment_rate_macro_species": 0.9825,
+        "known_assignment_coverage_macro_species": 0.99,
+        "known_assigned_accuracy_micro": 0.9924242424242424,
+        "unknown_false_assignment_rate_micro": 0.19,
+        "unknown_false_assignment_rate_macro_species": 0.29875,
+        "balanced_utility": 0.8418749999999999,
+        "unknown_false_assignment_by_stratum_macro_species": {
+          "congeneric_unknown": 0.5875,
+          "novel_genus_unknown": 0.01
+        }
+      }
+    },
+    "length_aware": {
+      "calibration": {
+        "queries": 720,
+        "parents": 72,
+        "known_queries": 400,
+        "unknown_queries": 320,
+        "known_species": 40,
+        "unknown_species": 6,
+        "known_correct_assignments": 400,
+        "known_wrong_assignments": 0,
+        "known_assigned_queries": 400,
+        "unknown_false_assignments": 0,
+        "known_correct_assignment_rate_micro": 1.0,
+        "known_correct_assignment_rate_macro_species": 1.0,
+        "known_assignment_coverage_macro_species": 1.0,
+        "known_assigned_accuracy_micro": 1.0,
+        "unknown_false_assignment_rate_micro": 0.0,
+        "unknown_false_assignment_rate_macro_species": 0.0,
+        "balanced_utility": 1.0,
+        "unknown_false_assignment_by_stratum_macro_species": {
+          "congeneric_unknown": 0.0,
+          "novel_genus_unknown": 0.0
+        }
+      },
+      "validation": {
+        "queries": 600,
+        "parents": 60,
+        "known_queries": 400,
+        "unknown_queries": 200,
+        "known_species": 40,
+        "unknown_species": 4,
+        "known_correct_assignments": 393,
+        "known_wrong_assignments": 3,
+        "known_assigned_queries": 396,
+        "unknown_false_assignments": 38,
+        "known_correct_assignment_rate_micro": 0.9825,
+        "known_correct_assignment_rate_macro_species": 0.9825,
+        "known_assignment_coverage_macro_species": 0.99,
+        "known_assigned_accuracy_micro": 0.9924242424242424,
+        "unknown_false_assignment_rate_micro": 0.19,
+        "unknown_false_assignment_rate_macro_species": 0.29875,
+        "balanced_utility": 0.8418749999999999,
+        "unknown_false_assignment_by_stratum_macro_species": {
+          "congeneric_unknown": 0.5875,
+          "novel_genus_unknown": 0.01
+        }
+      }
+    }
+  },
+  "comparisons_to_fixed": {
+    "top1": {
+      "balanced_utility_difference": -0.34562499999999996,
+      "descriptive_percentile_interval_95": [
+        -0.4925,
+        -0.115
+      ],
+      "known_species_units": 40,
+      "unknown_species_units": 4,
+      "replicates": 1000,
+      "caution": "Exploratory paired species bootstrap on a tiny convenience validation subset; not an external-generalization guarantee."
+    },
+    "evidence": {
+      "balanced_utility_difference": 0.0,
+      "descriptive_percentile_interval_95": [
+        0.0,
+        0.0
+      ],
+      "known_species_units": 40,
+      "unknown_species_units": 4,
+      "replicates": 1000,
+      "caution": "Exploratory paired species bootstrap on a tiny convenience validation subset; not an external-generalization guarantee."
+    },
+    "length_aware": {
+      "balanced_utility_difference": 0.0,
+      "descriptive_percentile_interval_95": [
+        0.0,
+        0.0
+      ],
+      "known_species_units": 40,
+      "unknown_species_units": 4,
+      "replicates": 1000,
+      "caution": "Exploratory paired species bootstrap on a tiny convenience validation subset; not an external-generalization guarantee."
+    }
+  },
+  "calibration_adaptations": {
+    "ge_300": {
+      "calibration_gain_over_global_evidence": 0.0,
+      "adapted": false,
+      "candidate_thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      },
+      "selected_thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      }
+    },
+    "lt_150": {
+      "calibration_gain_over_global_evidence": 0.0,
+      "adapted": false,
+      "candidate_thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      },
+      "selected_thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      }
+    },
+    "lt_300": {
+      "calibration_gain_over_global_evidence": 0.0,
+      "adapted": false,
+      "candidate_thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      },
+      "selected_thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      }
+    }
+  },
+  "reference_sha256": "5b7669cf2143034de23c728060bdf8e027395c89b5f9c22631d3426da058b7fe",
+  "benchmark_manifest_sha256": "5e402033ced2a74e2be6239ad94f9eb8c4aa1056b77ed5f521ae86c11890c042",
+  "search_manifest_sha256": "dcc0b3b9bf4b024571f0860bbc5cab068d85c4dcf0c494886dc0f98ce9b45a27",
+  "metric_definition": "Macro-average queries within each species, then species within known/unknown; balanced utility = 0.5*(known correct assignment + unknown rejection).",
+  "limitations": [
+    "Only four unknown validation species, two congeneric and two novel-genus; simulated descendants do not increase this biological sample size.",
+    "One window per length and substitutions only; no indels or empirical sequencing-error model.",
+    "Final test, external dataset, genus-level decision accuracy and posterior probabilities have not been evaluated.",
+    "Convenience reference contains only 80 species and excludes cross-species exact-sequence conflicts."
+  ]
+}

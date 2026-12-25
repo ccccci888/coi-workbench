@@ -1,0 +1,1296 @@
+{
+  "validation": {
+    "ref2_lr_base": {
+      "queries": 900,
+      "parents": 90,
+      "known_queries": 300,
+      "unknown_queries": 600,
+      "known_species": 30,
+      "unknown_species": 30,
+      "known_correct_assignments": 289,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 289,
+      "unknown_false_assignments": 95,
+      "known_correct_assignment_rate_micro": 0.9633333333333334,
+      "known_correct_assignment_rate_macro_species": 0.9633333333333334,
+      "known_assignment_coverage_macro_species": 0.9633333333333334,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.15833333333333333,
+      "unknown_false_assignment_rate_macro_species": 0.15833333333333333,
+      "balanced_utility": 0.9025000000000001,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.23,
+        "novel_genus_unknown": 0.015000000000000001
+      }
+    },
+    "ref2_lr_evidence": {
+      "queries": 900,
+      "parents": 90,
+      "known_queries": 300,
+      "unknown_queries": 600,
+      "known_species": 30,
+      "unknown_species": 30,
+      "known_correct_assignments": 289,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 289,
+      "unknown_false_assignments": 78,
+      "known_correct_assignment_rate_micro": 0.9633333333333334,
+      "known_correct_assignment_rate_macro_species": 0.9633333333333334,
+      "known_assignment_coverage_macro_species": 0.9633333333333334,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.13,
+      "unknown_false_assignment_rate_macro_species": 0.13,
+      "balanced_utility": 0.9166666666666667,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.1925,
+        "novel_genus_unknown": 0.005
+      }
+    },
+    "ref2_rf_base": {
+      "queries": 900,
+      "parents": 90,
+      "known_queries": 300,
+      "unknown_queries": 600,
+      "known_species": 30,
+      "unknown_species": 30,
+      "known_correct_assignments": 289,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 289,
+      "unknown_false_assignments": 83,
+      "known_correct_assignment_rate_micro": 0.9633333333333334,
+      "known_correct_assignment_rate_macro_species": 0.9633333333333334,
+      "known_assignment_coverage_macro_species": 0.9633333333333334,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.13833333333333334,
+      "unknown_false_assignment_rate_macro_species": 0.13833333333333334,
+      "balanced_utility": 0.9125,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.20249999999999999,
+        "novel_genus_unknown": 0.01
+      }
+    },
+    "ref2_rf_evidence": {
+      "queries": 900,
+      "parents": 90,
+      "known_queries": 300,
+      "unknown_queries": 600,
+      "known_species": 30,
+      "unknown_species": 30,
+      "known_correct_assignments": 289,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 289,
+      "unknown_false_assignments": 81,
+      "known_correct_assignment_rate_micro": 0.9633333333333334,
+      "known_correct_assignment_rate_macro_species": 0.9633333333333334,
+      "known_assignment_coverage_macro_species": 0.9633333333333334,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.135,
+      "unknown_false_assignment_rate_macro_species": 0.135,
+      "balanced_utility": 0.9141666666666667,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.2,
+        "novel_genus_unknown": 0.005
+      }
+    },
+    "ref4_lr_base": {
+      "queries": 900,
+      "parents": 90,
+      "known_queries": 300,
+      "unknown_queries": 600,
+      "known_species": 30,
+      "unknown_species": 30,
+      "known_correct_assignments": 290,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 290,
+      "unknown_false_assignments": 90,
+      "known_correct_assignment_rate_micro": 0.9666666666666667,
+      "known_correct_assignment_rate_macro_species": 0.9666666666666667,
+      "known_assignment_coverage_macro_species": 0.9666666666666667,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.15,
+      "unknown_false_assignment_rate_macro_species": 0.15,
+      "balanced_utility": 0.9083333333333334,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.22,
+        "novel_genus_unknown": 0.01
+      }
+    },
+    "ref4_lr_evidence": {
+      "queries": 900,
+      "parents": 90,
+      "known_queries": 300,
+      "unknown_queries": 600,
+      "known_species": 30,
+      "unknown_species": 30,
+      "known_correct_assignments": 290,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 290,
+      "unknown_false_assignments": 107,
+      "known_correct_assignment_rate_micro": 0.9666666666666667,
+      "known_correct_assignment_rate_macro_species": 0.9666666666666667,
+      "known_assignment_coverage_macro_species": 0.9666666666666667,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.17833333333333334,
+      "unknown_false_assignment_rate_macro_species": 0.17833333333333334,
+      "balanced_utility": 0.8941666666666668,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.26,
+        "novel_genus_unknown": 0.015000000000000001
+      }
+    },
+    "ref4_rf_base": {
+      "queries": 900,
+      "parents": 90,
+      "known_queries": 300,
+      "unknown_queries": 600,
+      "known_species": 30,
+      "unknown_species": 30,
+      "known_correct_assignments": 289,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 289,
+      "unknown_false_assignments": 73,
+      "known_correct_assignment_rate_micro": 0.9633333333333334,
+      "known_correct_assignment_rate_macro_species": 0.9633333333333334,
+      "known_assignment_coverage_macro_species": 0.9633333333333334,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.12166666666666667,
+      "unknown_false_assignment_rate_macro_species": 0.12166666666666667,
+      "balanced_utility": 0.9208333333333334,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.1775,
+        "novel_genus_unknown": 0.01
+      }
+    },
+    "ref4_rf_evidence": {
+      "queries": 900,
+      "parents": 90,
+      "known_queries": 300,
+      "unknown_queries": 600,
+      "known_species": 30,
+      "unknown_species": 30,
+      "known_correct_assignments": 290,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 290,
+      "unknown_false_assignments": 84,
+      "known_correct_assignment_rate_micro": 0.9666666666666667,
+      "known_correct_assignment_rate_macro_species": 0.9666666666666667,
+      "known_assignment_coverage_macro_species": 0.9666666666666667,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.14,
+      "unknown_false_assignment_rate_macro_species": 0.14,
+      "balanced_utility": 0.9133333333333333,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.2075,
+        "novel_genus_unknown": 0.005
+      }
+    },
+    "ref2_rule_tuned": {
+      "queries": 900,
+      "parents": 90,
+      "known_queries": 300,
+      "unknown_queries": 600,
+      "known_species": 30,
+      "unknown_species": 30,
+      "known_correct_assignments": 289,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 289,
+      "unknown_false_assignments": 84,
+      "known_correct_assignment_rate_micro": 0.9633333333333334,
+      "known_correct_assignment_rate_macro_species": 0.9633333333333334,
+      "known_assignment_coverage_macro_species": 0.9633333333333334,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.14,
+      "unknown_false_assignment_rate_macro_species": 0.13999999999999999,
+      "balanced_utility": 0.9116666666666667,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.20249999999999999,
+        "novel_genus_unknown": 0.015000000000000001
+      }
+    },
+    "ref2_rule_transferred": {
+      "queries": 900,
+      "parents": 90,
+      "known_queries": 300,
+      "unknown_queries": 600,
+      "known_species": 30,
+      "unknown_species": 30,
+      "known_correct_assignments": 289,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 289,
+      "unknown_false_assignments": 84,
+      "known_correct_assignment_rate_micro": 0.9633333333333334,
+      "known_correct_assignment_rate_macro_species": 0.9633333333333334,
+      "known_assignment_coverage_macro_species": 0.9633333333333334,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.14,
+      "unknown_false_assignment_rate_macro_species": 0.13999999999999999,
+      "balanced_utility": 0.9116666666666667,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.20249999999999999,
+        "novel_genus_unknown": 0.015000000000000001
+      }
+    },
+    "ref4_rule_tuned": {
+      "queries": 900,
+      "parents": 90,
+      "known_queries": 300,
+      "unknown_queries": 600,
+      "known_species": 30,
+      "unknown_species": 30,
+      "known_correct_assignments": 290,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 290,
+      "unknown_false_assignments": 86,
+      "known_correct_assignment_rate_micro": 0.9666666666666667,
+      "known_correct_assignment_rate_macro_species": 0.9666666666666667,
+      "known_assignment_coverage_macro_species": 0.9666666666666667,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.14333333333333334,
+      "unknown_false_assignment_rate_macro_species": 0.14333333333333334,
+      "balanced_utility": 0.9116666666666667,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.2075,
+        "novel_genus_unknown": 0.015000000000000001
+      }
+    },
+    "ref4_rule_transferred": {
+      "queries": 900,
+      "parents": 90,
+      "known_queries": 300,
+      "unknown_queries": 600,
+      "known_species": 30,
+      "unknown_species": 30,
+      "known_correct_assignments": 290,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 290,
+      "unknown_false_assignments": 86,
+      "known_correct_assignment_rate_micro": 0.9666666666666667,
+      "known_correct_assignment_rate_macro_species": 0.9666666666666667,
+      "known_assignment_coverage_macro_species": 0.9666666666666667,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.14333333333333334,
+      "unknown_false_assignment_rate_macro_species": 0.14333333333333334,
+      "balanced_utility": 0.9116666666666667,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.2075,
+        "novel_genus_unknown": 0.015000000000000001
+      }
+    }
+  },
+  "comparisons": {
+    "primary_reference_count_rf_base": {
+      "balanced_utility_difference": 0.008333333333333415,
+      "percentile_interval_95": [
+        0.0016666666666666666,
+        0.016666666666666666
+      ],
+      "known_correct_difference": 0.0,
+      "unknown_rejection_difference": 0.016666666666666666,
+      "known_correct_interval_95": [
+        0.0,
+        0.0
+      ],
+      "unknown_rejection_interval_95": [
+        0.003333333333333333,
+        0.03333333333333333
+      ],
+      "replicates": 1000,
+      "genus_clusters": 40,
+      "resampling": "Paired genus clusters stratified by design, species weights, all descendants together"
+    },
+    "secondary_reference_count_lr_evidence": {
+      "balanced_utility_difference": -0.022499999999999964,
+      "percentile_interval_95": [
+        -0.04502083333333334,
+        -0.0033333333333333327
+      ],
+      "known_correct_difference": 0.003333333333333333,
+      "unknown_rejection_difference": -0.04833333333333333,
+      "known_correct_interval_95": [
+        0.0,
+        0.010000000000000002
+      ],
+      "unknown_rejection_interval_95": [
+        -0.09333333333333335,
+        -0.010000000000000002
+      ],
+      "replicates": 1000,
+      "genus_clusters": 40,
+      "resampling": "Paired genus clusters stratified by design, species weights, all descendants together"
+    },
+    "ablation_feature_by_coverage_interaction": {
+      "balanced_utility_difference": -0.02833333333333332,
+      "percentile_interval_95": [
+        -0.054166666666666675,
+        -0.007479166666666684
+      ],
+      "known_correct_difference": 0.0,
+      "unknown_rejection_difference": -0.05666666666666667,
+      "known_correct_interval_95": [
+        0.0,
+        0.0
+      ],
+      "unknown_rejection_interval_95": [
+        -0.10833333333333335,
+        -0.014958333333333369
+      ],
+      "replicates": 1000,
+      "genus_clusters": 40,
+      "resampling": "Paired genus clusters stratified by design, species weights, all descendants together"
+    }
+  },
+  "retrieval_ceilings_validation": {
+    "2": 1.0,
+    "4": 1.0
+  },
+  "training_manifest_sha256": "f1b01b28456f357ac1c62aeb44baffc19a34051c4a46078a01b78163a3cc53a9",
+  "panel_manifest_sha256": "f9fa52e27a94a5a750e1619f30cab4056f6afb5de83f8fc0bedea652fdcd957e",
+  "original_final_test_evaluated": false,
+  "scope": "Within the same cleaned CSIRO collection on new query genera; annotated reference taxa remain available to retrieval. One nested reference sample, not multiple repeated reference draws or external validation. Reference-rich taxa are a selected subset; added coverage can also improve nearest hits for unknown species and need not lower false acceptance.",
+  "output_sha256": {
+    "validation_decisions.tsv": "a363e0f573303bcbed9735bcf6c05ab073dea5a939ad6c403e7c7a7f4637cd9e",
+    "per_species.tsv": "24ab93f5f4bd9cab155976c8a867b63d3b84a9e96cbf35777eb016995c6b0b94",
+    "per_scenario.json": "3c43962c85b1cdef8be4596ab65d245839dd0732a5b257106a6ed60353184a68"
+  },
+  "training": {
+    "models": {
+      "ref2_lr_base": {
+        "reference_size": 2,
+        "specification": {
+          "name": "lr_base",
+          "estimator": "logistic",
+          "features": "base"
+        },
+        "features": [
+          "length_bp",
+          "top_identity",
+          "top_coverage",
+          "top_bits_per_base",
+          "species_margin",
+          "runner_observed"
+        ],
+        "threshold": 0.7000000000000001,
+        "oof": {
+          "threshold": 0.7000000000000001,
+          "known_correct": 0.9861111111111112,
+          "unknown_false": 0.021666666666666667,
+          "balanced_utility": 0.9822222222222222
+        },
+        "fitting_cases": 960,
+        "fitting_positives": 360,
+        "model_sha256": "4b3a1f22bbf23b660e1b9ba0f9b737c761f8e41e36517a8bcf99a9fff4a45838",
+        "parameters": {
+          "coefficients": {
+            "length_bp": -0.23070000578155456,
+            "top_identity": 3.5759916696679075,
+            "top_coverage": 0.2203387039649201,
+            "top_bits_per_base": 3.7681118231845963,
+            "species_margin": 1.2209973569703034,
+            "runner_observed": 0.0
+          },
+          "mean": [
+            275.58958333333334,
+            0.9027545937500031,
+            0.9924124439488937,
+            1.3601892679353154,
+            0.13078934116804103,
+            1.0
+          ],
+          "scale": [
+            173.52062286126034,
+            0.07243279397455242,
+            0.02817874398855306,
+            0.3320491329033238,
+            0.1396025651852658,
+            1.0
+          ],
+          "iterations": [
+            14
+          ]
+        },
+        "seconds": 0.4774452999699861,
+        "reload_verified": true
+      },
+      "ref2_lr_evidence": {
+        "reference_size": 2,
+        "specification": {
+          "name": "lr_evidence",
+          "estimator": "logistic",
+          "features": "evidence"
+        },
+        "features": [
+          "length_bp",
+          "top_identity",
+          "top_coverage",
+          "top_bits_per_base",
+          "species_margin",
+          "runner_observed",
+          "within_reference_overlap",
+          "within_reference_variation",
+          "query_outside_reference_alleles",
+          "query_fixed_reference_mismatch",
+          "outside_to_variation_ratio",
+          "observed_diagnostic_site_count",
+          "fixed_reference_separation",
+          "diagnostic_top_support",
+          "diagnostic_runner_support",
+          "diagnostic_comparable_coverage"
+        ],
+        "threshold": 0.66,
+        "oof": {
+          "threshold": 0.66,
+          "known_correct": 1.0,
+          "unknown_false": 0.008333333333333333,
+          "balanced_utility": 0.9958333333333333
+        },
+        "fitting_cases": 960,
+        "fitting_positives": 360,
+        "model_sha256": "5ed2bf407906e5571c3ab338e0182903a4f572ca44404a20744d95fcab295c10",
+        "parameters": {
+          "coefficients": {
+            "length_bp": 0.23860770725265368,
+            "top_identity": 1.2507564211293767,
+            "top_coverage": 0.2980424716898177,
+            "top_bits_per_base": 1.2892676274394896,
+            "species_margin": 1.1474110325260487,
+            "runner_observed": 0.0,
+            "within_reference_overlap": 0.09458830043958943,
+            "within_reference_variation": -0.7475511720558248,
+            "query_outside_reference_alleles": -0.9508345748068127,
+            "query_fixed_reference_mismatch": -0.924335178760798,
+            "outside_to_variation_ratio": -0.8319139173071137,
+            "observed_diagnostic_site_count": -0.7282073018069639,
+            "fixed_reference_separation": -0.7654384768375867,
+            "diagnostic_top_support": 1.6617097775660383,
+            "diagnostic_runner_support": -2.2646842903823114,
+            "diagnostic_comparable_coverage": -0.1442267338253193
+          },
+          "mean": [
+            275.58958333333334,
+            0.9027545937500031,
+            0.9924124439488937,
+            1.3601892679353154,
+            0.13078934116804103,
+            1.0,
+            0.9863152368656064,
+            0.015568938843733593,
+            0.09356980377094627,
+            0.09311021421324205,
+            11.871234890424246,
+            33.052083333333336,
+            0.11993262594269541,
+            0.660041506101274,
+            0.22660837579370643,
+            0.9761100803629307
+          ],
+          "scale": [
+            173.52062286126034,
+            0.07243279397455242,
+            0.02817874398855306,
+            0.3320491329033238,
+            0.1396025651852658,
+            1.0,
+            0.045450218087369876,
+            0.030636476414708656,
+            0.071138778048405,
+            0.07090030214480544,
+            14.604163371310895,
+            28.089688867264503,
+            0.05694929144020814,
+            0.2633947526098046,
+            0.180639933863253,
+            0.05611631449099382
+          ],
+          "iterations": [
+            18
+          ]
+        },
+        "seconds": 0.39475670002866536,
+        "reload_verified": true
+      },
+      "ref2_rf_base": {
+        "reference_size": 2,
+        "specification": {
+          "name": "rf_base",
+          "estimator": "forest",
+          "features": "base"
+        },
+        "features": [
+          "length_bp",
+          "top_identity",
+          "top_coverage",
+          "top_bits_per_base",
+          "species_margin",
+          "runner_observed"
+        ],
+        "threshold": 0.58,
+        "oof": {
+          "threshold": 0.58,
+          "known_correct": 0.9861111111111112,
+          "unknown_false": 0.015,
+          "balanced_utility": 0.9855555555555556
+        },
+        "fitting_cases": 960,
+        "fitting_positives": 360,
+        "model_sha256": "99e3698ed28254bf70a57f8d7cbed8c4a160a0056e19230083c514cfe0fa3b8c",
+        "parameters": {
+          "trees": 200,
+          "importance": {
+            "length_bp": 0.0022091900862274217,
+            "top_identity": 0.40315594520615416,
+            "top_coverage": 0.05736784618857453,
+            "top_bits_per_base": 0.4157997802258935,
+            "species_margin": 0.1214672382931504,
+            "runner_observed": 0.0
+          }
+        },
+        "seconds": 2.0151726999902166,
+        "reload_verified": true
+      },
+      "ref2_rf_evidence": {
+        "reference_size": 2,
+        "specification": {
+          "name": "rf_evidence",
+          "estimator": "forest",
+          "features": "evidence"
+        },
+        "features": [
+          "length_bp",
+          "top_identity",
+          "top_coverage",
+          "top_bits_per_base",
+          "species_margin",
+          "runner_observed",
+          "within_reference_overlap",
+          "within_reference_variation",
+          "query_outside_reference_alleles",
+          "query_fixed_reference_mismatch",
+          "outside_to_variation_ratio",
+          "observed_diagnostic_site_count",
+          "fixed_reference_separation",
+          "diagnostic_top_support",
+          "diagnostic_runner_support",
+          "diagnostic_comparable_coverage"
+        ],
+        "threshold": 0.6,
+        "oof": {
+          "threshold": 0.6,
+          "known_correct": 0.9916666666666667,
+          "unknown_false": 0.01,
+          "balanced_utility": 0.9908333333333333
+        },
+        "fitting_cases": 960,
+        "fitting_positives": 360,
+        "model_sha256": "9154ce5dda1f4e62d830c34b89077ba069ce613c0fe26e4c6cd21a66126d2762",
+        "parameters": {
+          "trees": 200,
+          "importance": {
+            "length_bp": 0.00015716487212738282,
+            "top_identity": 0.12408554373566695,
+            "top_coverage": 0.004716730639620276,
+            "top_bits_per_base": 0.20674312551754997,
+            "species_margin": 0.01163338533805496,
+            "runner_observed": 0.0,
+            "within_reference_overlap": 0.004425136174672055,
+            "within_reference_variation": 0.0002972779453679034,
+            "query_outside_reference_alleles": 0.2370456847721265,
+            "query_fixed_reference_mismatch": 0.14338937588730247,
+            "outside_to_variation_ratio": 0.021833931960889005,
+            "observed_diagnostic_site_count": 0.0007527354340971816,
+            "fixed_reference_separation": 0.0011118064374103212,
+            "diagnostic_top_support": 0.1688417480326968,
+            "diagnostic_runner_support": 0.07491630845499851,
+            "diagnostic_comparable_coverage": 5.004479741964372e-05
+          }
+        },
+        "seconds": 1.9755723999696784,
+        "reload_verified": true
+      },
+      "ref4_lr_base": {
+        "reference_size": 4,
+        "specification": {
+          "name": "lr_base",
+          "estimator": "logistic",
+          "features": "base"
+        },
+        "features": [
+          "length_bp",
+          "top_identity",
+          "top_coverage",
+          "top_bits_per_base",
+          "species_margin",
+          "runner_observed"
+        ],
+        "threshold": 0.75,
+        "oof": {
+          "threshold": 0.75,
+          "known_correct": 0.9777777777777777,
+          "unknown_false": 0.013333333333333334,
+          "balanced_utility": 0.9822222222222222
+        },
+        "fitting_cases": 960,
+        "fitting_positives": 360,
+        "model_sha256": "c024fc8dace3df7e5e511e3166a9966918b64834dcf8751764c9d8f45b39d775",
+        "parameters": {
+          "coefficients": {
+            "length_bp": -0.1864420046498338,
+            "top_identity": 3.571251465938203,
+            "top_coverage": 0.4631530837025534,
+            "top_bits_per_base": 3.808276208429133,
+            "species_margin": 1.0887229539711172,
+            "runner_observed": 0.0
+          },
+          "mean": [
+            275.58958333333334,
+            0.903581937500003,
+            0.9928175627850226,
+            1.3644042157606253,
+            0.1274354845150746,
+            1.0
+          ],
+          "scale": [
+            173.52062286126034,
+            0.07249145890778735,
+            0.02771556822289205,
+            0.3324233020155519,
+            0.13986410067478888,
+            1.0
+          ],
+          "iterations": [
+            14
+          ]
+        },
+        "seconds": 0.3865372999571264,
+        "reload_verified": true
+      },
+      "ref4_lr_evidence": {
+        "reference_size": 4,
+        "specification": {
+          "name": "lr_evidence",
+          "estimator": "logistic",
+          "features": "evidence"
+        },
+        "features": [
+          "length_bp",
+          "top_identity",
+          "top_coverage",
+          "top_bits_per_base",
+          "species_margin",
+          "runner_observed",
+          "within_reference_overlap",
+          "within_reference_variation",
+          "query_outside_reference_alleles",
+          "query_fixed_reference_mismatch",
+          "outside_to_variation_ratio",
+          "observed_diagnostic_site_count",
+          "fixed_reference_separation",
+          "diagnostic_top_support",
+          "diagnostic_runner_support",
+          "diagnostic_comparable_coverage"
+        ],
+        "threshold": 0.29,
+        "oof": {
+          "threshold": 0.29,
+          "known_correct": 0.9972222222222222,
+          "unknown_false": 0.016666666666666666,
+          "balanced_utility": 0.9902777777777778
+        },
+        "fitting_cases": 960,
+        "fitting_positives": 360,
+        "model_sha256": "b325f0401ac69a8c080cea568c6acc9ef89ca59c82e1eff6a68c0f7c6befa766",
+        "parameters": {
+          "coefficients": {
+            "length_bp": 0.10678779840972943,
+            "top_identity": 1.4843842681598158,
+            "top_coverage": 0.407207195692028,
+            "top_bits_per_base": 1.5332978412779439,
+            "species_margin": 1.2383876837810837,
+            "runner_observed": 0.0,
+            "within_reference_overlap": 0.11060188821891007,
+            "within_reference_variation": -0.588903636258221,
+            "query_outside_reference_alleles": -1.229597080871455,
+            "query_fixed_reference_mismatch": -1.202420581969293,
+            "outside_to_variation_ratio": -0.8803366635841801,
+            "observed_diagnostic_site_count": -0.6923472407768734,
+            "fixed_reference_separation": -0.8109051328930574,
+            "diagnostic_top_support": 0.42539361195789194,
+            "diagnostic_runner_support": -2.5092896283608477,
+            "diagnostic_comparable_coverage": -0.16952948798984296
+          },
+          "mean": [
+            275.58958333333334,
+            0.903581937500003,
+            0.9928175627850226,
+            1.3644042157606253,
+            0.1274354845150746,
+            1.0,
+            0.9809197642690831,
+            0.022639306964001425,
+            0.09217286935131411,
+            0.09150956300469819,
+            8.068496465433938,
+            30.641666666666666,
+            0.11156668646084734,
+            0.6357591540044262,
+            0.2223967372113943,
+            0.9708801146150032
+          ],
+          "scale": [
+            173.52062286126034,
+            0.07249145890778735,
+            0.02771556822289205,
+            0.3324233020155519,
+            0.13986410067478888,
+            1.0,
+            0.05344803348877121,
+            0.03486466253354777,
+            0.07030263162924127,
+            0.06986170643990768,
+            9.979623500683342,
+            27.20957883826126,
+            0.05847118956071071,
+            0.2888182485879941,
+            0.18644174367785502,
+            0.05816667221716465
+          ],
+          "iterations": [
+            12
+          ]
+        },
+        "seconds": 0.41363949998049065,
+        "reload_verified": true
+      },
+      "ref4_rf_base": {
+        "reference_size": 4,
+        "specification": {
+          "name": "rf_base",
+          "estimator": "forest",
+          "features": "base"
+        },
+        "features": [
+          "length_bp",
+          "top_identity",
+          "top_coverage",
+          "top_bits_per_base",
+          "species_margin",
+          "runner_observed"
+        ],
+        "threshold": 0.62,
+        "oof": {
+          "threshold": 0.62,
+          "known_correct": 0.9805555555555555,
+          "unknown_false": 0.01,
+          "balanced_utility": 0.9852777777777778
+        },
+        "fitting_cases": 960,
+        "fitting_positives": 360,
+        "model_sha256": "8263fa433d86f69d788580a6db03d802044cf1c03086a4e2b1d011e9a6173ae3",
+        "parameters": {
+          "trees": 200,
+          "importance": {
+            "length_bp": 0.0017230741158611516,
+            "top_identity": 0.4136606959347285,
+            "top_coverage": 0.06402380350538375,
+            "top_bits_per_base": 0.40634013140527914,
+            "species_margin": 0.11425229503874738,
+            "runner_observed": 0.0
+          }
+        },
+        "seconds": 2.0008142999722622,
+        "reload_verified": true
+      },
+      "ref4_rf_evidence": {
+        "reference_size": 4,
+        "specification": {
+          "name": "rf_evidence",
+          "estimator": "forest",
+          "features": "evidence"
+        },
+        "features": [
+          "length_bp",
+          "top_identity",
+          "top_coverage",
+          "top_bits_per_base",
+          "species_margin",
+          "runner_observed",
+          "within_reference_overlap",
+          "within_reference_variation",
+          "query_outside_reference_alleles",
+          "query_fixed_reference_mismatch",
+          "outside_to_variation_ratio",
+          "observed_diagnostic_site_count",
+          "fixed_reference_separation",
+          "diagnostic_top_support",
+          "diagnostic_runner_support",
+          "diagnostic_comparable_coverage"
+        ],
+        "threshold": 0.52,
+        "oof": {
+          "threshold": 0.52,
+          "known_correct": 0.9861111111111112,
+          "unknown_false": 0.006666666666666667,
+          "balanced_utility": 0.9897222222222223
+        },
+        "fitting_cases": 960,
+        "fitting_positives": 360,
+        "model_sha256": "cb2c96bf8bfccc48b966fbbdf7ba64155197729722550fadf36aab9a32eb718c",
+        "parameters": {
+          "trees": 200,
+          "importance": {
+            "length_bp": 9.049870346177786e-05,
+            "top_identity": 0.14139795235857108,
+            "top_coverage": 0.005246501499602511,
+            "top_bits_per_base": 0.20689028762206152,
+            "species_margin": 0.012342346156377451,
+            "runner_observed": 0.0,
+            "within_reference_overlap": 0.0026847246829749464,
+            "within_reference_variation": 0.00023151301705746317,
+            "query_outside_reference_alleles": 0.2405231729497734,
+            "query_fixed_reference_mismatch": 0.21029110755669914,
+            "outside_to_variation_ratio": 0.021880871034403337,
+            "observed_diagnostic_site_count": 0.00198377138497303,
+            "fixed_reference_separation": 0.0020841095600542606,
+            "diagnostic_top_support": 0.0576943749478584,
+            "diagnostic_runner_support": 0.09621718876903665,
+            "diagnostic_comparable_coverage": 0.0004415797570950771
+          }
+        },
+        "seconds": 1.9731971999863163,
+        "reload_verified": true
+      }
+    },
+    "rules": {
+      "ref2_rule_tuned": {
+        "identity": 95.0,
+        "coverage": 0.8,
+        "known_correct": 0.9888888888888889,
+        "unknown_false": 0.016666666666666666,
+        "balanced_utility": 0.9861111111111112
+      },
+      "ref2_rule_transferred": {
+        "identity": 95.0,
+        "coverage": 0.8
+      },
+      "ref4_rule_tuned": {
+        "identity": 95.0,
+        "coverage": 0.8,
+        "known_correct": 0.9888888888888889,
+        "unknown_false": 0.011666666666666667,
+        "balanced_utility": 0.9886111111111111
+      },
+      "ref4_rule_transferred": {
+        "identity": 95.0,
+        "coverage": 0.8
+      }
+    },
+    "calibration_ceilings": {
+      "2": 1.0,
+      "4": 1.0
+    },
+    "common_known_correct_floor": 0.95,
+    "feature_manifest_sha256": "0a102ddadac7b9b83d69724b5841df82c9dad578e90a3d21cb74773f400b39d6",
+    "protocol_sha256": "7a9fdab93a852374a3314022985d6bf0b3b53ca2d8086d820fb9de715480ffcd",
+    "runner_sha256": "570f6a88ac46c099e439022e36a92c26c814bb0e0b554a00d6cd738fbea1dfe8",
+    "validation_scored": false,
+    "file_sha256": {
+      "rules.json": "fa67f70b0208e44741fcf4b23cbb425535897b7ed1190db1b1e4471799616d83",
+      "genus_folds.json": "11dfae41e90f5da27d9a190d9074af827ca9165265b710ae5557078a0c6a1642",
+      "cross_validation_audit.json": "a40df961da171d16ab0f11e77cf148c11449886b6b76988c08ab95e68a41b53a"
+    },
+    "versions": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "joblib": "1.6.0"
+    }
+  },
+  "protocol": {
+    "version": 1,
+    "seed": 2026120901,
+    "hypothesis": "Increasing nested independent reference groups per known species from two to four improves acceptance/review performance on exactly the same queries.",
+    "reference_sizes": [
+      2,
+      4
+    ],
+    "calibration": "Retain prior reference-evidence calibration known species with >=5 connected groups and all its real unknown species. Preserve their original query sequences and original two references; add two other independent groups. No previous validation query is fitted.",
+    "validation": "Exclude genera in the original split, fresh-development panel, and reference-evidence validation panel. Hash-select 20 genera with a known species having >=5 groups and another unknown having >=3; 10 remaining genera with one known species having >=5; 10 remaining genera with exactly one >=3-group species as novel unknown. Eligibility and hash selection only, never outcomes.",
+    "reference_selection": "Four groups per known species. Size two is the original old pair for calibration taxa, or the first two hash-ranked reference groups for new taxa. The two added groups do not overlap any query specimen or connected group. Known query group and all unknown queries are identical in both arms.",
+    "queries": "Preserve selected original calibration descendants. New validation has 30 known / 30 unknown species in 40 genera and 90 sources; full clean plus 100/200/400 bp at 0/1/3 percent substitutions, one window per length. 900 validation queries: 300 known and 600 unknown.",
+    "fragment_lengths_bp": [
+      100,
+      200,
+      400
+    ],
+    "substitution_rates": [
+      0.0,
+      0.01,
+      0.03
+    ],
+    "search": "Run separate BLAST searches against each actual reference database; never emulate the smaller database by filtering larger-database hits because E-value filtering depends on database size.",
+    "features": "Reuse six base features. Generalize the previous ten reference evidence features to all n selected reference groups: all n must supply ACGT at a comparable coordinate; variation means >1 state, fixed means exactly one state. Diagnostic sites require both candidate species each fixed across all n and different. Identical formula at n=2 must reproduce the previous feature function. Missing required HSPs give zero evidence and zero comparable coverage.",
+    "models": [
+      {
+        "name": "lr_base",
+        "estimator": "logistic",
+        "features": "base"
+      },
+      {
+        "name": "lr_evidence",
+        "estimator": "logistic",
+        "features": "evidence"
+      },
+      {
+        "name": "rf_base",
+        "estimator": "forest",
+        "features": "base"
+      },
+      {
+        "name": "rf_evidence",
+        "estimator": "forest",
+        "features": "evidence"
+      }
+    ],
+    "logistic": {
+      "C": 1.0,
+      "max_iter": 2000,
+      "solver": "lbfgs"
+    },
+    "forest": {
+      "n_estimators": 200,
+      "max_depth": 6,
+      "min_samples_leaf": 5,
+      "max_features": "sqrt",
+      "n_jobs": 2
+    },
+    "inner_folds": "Three genus-disjoint folds, deterministic round-robin within mixed/known-only/unknown-only query-genus categories; common mapping for both reference sizes.",
+    "weighting": "Every learned arm fits identical original calibration cases, no masked augmentation; 0.5 known and 0.5 unknown budgets, equal species within kind. Logistic StandardScaler is unweighted and fitting-fold only.",
+    "threshold_selection": "OOF only; threshold 0..1 by .01, maximize macro-species balanced utility, retain >=.95 times minimum unique-correct calibration retrieval ceiling across the two sizes. One common floor. Rule grids/tie-break and model score tie-break are as in prior experiment. Freshly tune each size separately on same calibration truth.",
+    "rule_identity_grid": [
+      95.0,
+      97.0,
+      98.0,
+      99.0,
+      99.5,
+      100.0
+    ],
+    "rule_coverage_grid": [
+      0.8,
+      0.9,
+      0.95
+    ],
+    "known_retention_of_retrievable": 0.95,
+    "primary_comparison": "RF base at four references minus RF base at two: coverage effect without new evidence features.",
+    "secondary_comparison": "LR evidence at four references minus LR evidence at two: combined retrieval/reference-feature coverage effect.",
+    "prespecified_ablation": "Difference-in-differences: [LR evidence minus LR base] at four references, minus the same feature increment at two references.",
+    "bootstrap_replicates": 1000,
+    "uncertainty": "Paired genus-cluster bootstrap, stratified congeneric 20 / known_only 10 / novel 10; use original species weights (known 2/3 congeneric and 1/3 known_only, unknown 2/3 congeneric and 1/3 novel). Keep all species and descendants together. Descriptive percentile 95% intervals; no multiplicity correction.",
+    "freeze_gate": "All eight model files, fitting scalers, operating thresholds, common floor and rules are saved with hashes before scoring new validation truth. No validation retuning. Same model seed across sizes.",
+    "shared_guard": "Every arm reviews no hits and cross-species equal top score.",
+    "scope": "Within the same cleaned CSIRO collection on new query genera; annotated reference taxa remain available to retrieval. One nested reference sample, not multiple repeated reference draws or external validation. Reference-rich taxa are a selected subset; added coverage can also improve nearest hits for unknown species and need not lower false acceptance.",
+    "limits": "Two versus four exact/specimen-independent groups do not cover all biological diversity. Substitutions only, one window per length, original labels, and upstream exclusion of exact cross-species conflicts. Original final test remains untouched; no product development."
+  },
+  "audit": {
+    "checks": {
+      "feature_examples_n2_equivalence_n4_variation_and_missing_hsp": true,
+      "runner_snapshot_matches_execution": true,
+      "summary_bound_to_training_freeze": true,
+      "training_gate_before_validation_scoring": true,
+      "all_sources_match_frozen_feature_manifest": true,
+      "protocol_and_feature_binding": true,
+      "expected_counts": true,
+      "two_reference_library_nested_in_four": true,
+      "identical_reference_species_across_sizes": true,
+      "exactly_two_or_four_independent_records_per_species": true,
+      "identical_calibration_truth_and_query_membership": true,
+      "identical_validation_truth_and_query_membership": true,
+      "new_validation_40_genera_exclude_all_prior_panels": true,
+      "validation_no_supervised_targets": true,
+      "outer_disjoint_genus": true,
+      "outer_disjoint_species": true,
+      "outer_disjoint_parent_id": true,
+      "outer_disjoint_sample_id": true,
+      "outer_disjoint_parent_sequence_group": true,
+      "outer_disjoint_derived_group": true,
+      "reference_query_disjoint_process_id": true,
+      "reference_query_disjoint_sample_id": true,
+      "reference_query_disjoint_sequence_group": true,
+      "reference_query_full_connected_components_disjoint": true,
+      "four_independent_connected_components_per_species": true,
+      "all_known_taxa_have_at_least_five_components": true,
+      "all_real_unknown_species_absent_from_reference": true,
+      "all_1860_query_sequences_and_noise_reconstructed": true,
+      "calibration_queries_preserved_from_previous_experiment": true,
+      "old_calibration_pair_preserved_exactly": true,
+      "n2_formula_equivalence_on_all_cases_recorded": true,
+      "all_24_inner_fits_genus_disjoint": true,
+      "inner_fits_exclude_validation_genera": true,
+      "all_arms_meet_one_common_calibration_floor": true,
+      "common_floor_is_minimum_ceiling_retention": true,
+      "separate_actual_blast_databases_used": true,
+      "all_twelve_method_metrics_reconcile": true,
+      "eight_models_reproduce_saved_validation_without_retraining": true,
+      "identical_paired_bootstrap_zero": true,
+      "all_three_paired_genus_comparisons_reproduce": true,
+      "frozen_validation_output_hashes_unchanged": true,
+      "previous_reference_evidence_outputs_and_models_unchanged": true
+    },
+    "models": {
+      "ref2_lr_base": {
+        "hash_and_finite_outputs_verified": true,
+        "training_only_scaling": true,
+        "iterations": [
+          14
+        ],
+        "all_validation_scores_and_decisions_reproduced": true
+      },
+      "ref2_lr_evidence": {
+        "hash_and_finite_outputs_verified": true,
+        "training_only_scaling": true,
+        "iterations": [
+          18
+        ],
+        "all_validation_scores_and_decisions_reproduced": true
+      },
+      "ref2_rf_base": {
+        "hash_and_finite_outputs_verified": true,
+        "fitted_trees": 200,
+        "all_validation_scores_and_decisions_reproduced": true
+      },
+      "ref2_rf_evidence": {
+        "hash_and_finite_outputs_verified": true,
+        "fitted_trees": 200,
+        "all_validation_scores_and_decisions_reproduced": true
+      },
+      "ref4_lr_base": {
+        "hash_and_finite_outputs_verified": true,
+        "training_only_scaling": true,
+        "iterations": [
+          14
+        ],
+        "all_validation_scores_and_decisions_reproduced": true
+      },
+      "ref4_lr_evidence": {
+        "hash_and_finite_outputs_verified": true,
+        "training_only_scaling": true,
+        "iterations": [
+          12
+        ],
+        "all_validation_scores_and_decisions_reproduced": true
+      },
+      "ref4_rf_base": {
+        "hash_and_finite_outputs_verified": true,
+        "fitted_trees": 200,
+        "all_validation_scores_and_decisions_reproduced": true
+      },
+      "ref4_rf_evidence": {
+        "hash_and_finite_outputs_verified": true,
+        "fitted_trees": 200,
+        "all_validation_scores_and_decisions_reproduced": true
+      }
+    },
+    "passed": 42,
+    "failed": [],
+    "final_test": "Original final split query files were not opened or predicted by this study or audit."
+  },
+  "diagnosis": {
+    "paired_decision_changes": {
+      "rule_tuned": {
+        "counts": {
+          "known_correct_gained": 1,
+          "known_correct_lost": 0,
+          "unknown_errors_prevented": 0,
+          "unknown_errors_added": 2
+        },
+        "unknown_species_changes": {
+          "Scomberomorus queenslandicus": {
+            "prevented": 0,
+            "added": 2
+          }
+        }
+      },
+      "lr_base": {
+        "counts": {
+          "known_correct_gained": 1,
+          "known_correct_lost": 0,
+          "unknown_errors_prevented": 6,
+          "unknown_errors_added": 1
+        },
+        "unknown_species_changes": {
+          "Dentex spariformis": {
+            "prevented": 1,
+            "added": 0
+          },
+          "Nansenia ardesiaca": {
+            "prevented": 1,
+            "added": 0
+          },
+          "Notoraja azurea": {
+            "prevented": 1,
+            "added": 0
+          },
+          "Rhizoprionodon taylori": {
+            "prevented": 3,
+            "added": 0
+          },
+          "Scomberomorus queenslandicus": {
+            "prevented": 0,
+            "added": 1
+          }
+        }
+      },
+      "lr_evidence": {
+        "counts": {
+          "known_correct_gained": 1,
+          "known_correct_lost": 0,
+          "unknown_errors_prevented": 0,
+          "unknown_errors_added": 29
+        },
+        "unknown_species_changes": {
+          "Atelomycterus marnkalha": {
+            "prevented": 0,
+            "added": 2
+          },
+          "Dentex spariformis": {
+            "prevented": 0,
+            "added": 6
+          },
+          "Euthynnus affinis": {
+            "prevented": 0,
+            "added": 2
+          },
+          "Poecilopsetta natalensis": {
+            "prevented": 0,
+            "added": 9
+          },
+          "Rhizoprionodon taylori": {
+            "prevented": 0,
+            "added": 8
+          },
+          "Scomberomorus queenslandicus": {
+            "prevented": 0,
+            "added": 2
+          }
+        }
+      },
+      "rf_base": {
+        "counts": {
+          "known_correct_gained": 0,
+          "known_correct_lost": 0,
+          "unknown_errors_prevented": 10,
+          "unknown_errors_added": 0
+        },
+        "unknown_species_changes": {
+          "Atelomycterus marnkalha": {
+            "prevented": 1,
+            "added": 0
+          },
+          "Bassanago hirsutus": {
+            "prevented": 1,
+            "added": 0
+          },
+          "Dentex spariformis": {
+            "prevented": 3,
+            "added": 0
+          },
+          "Poecilopsetta natalensis": {
+            "prevented": 1,
+            "added": 0
+          },
+          "Rhizoprionodon taylori": {
+            "prevented": 4,
+            "added": 0
+          }
+        }
+      },
+      "rf_evidence": {
+        "counts": {
+          "known_correct_gained": 1,
+          "known_correct_lost": 0,
+          "unknown_errors_prevented": 0,
+          "unknown_errors_added": 3
+        },
+        "unknown_species_changes": {
+          "Borostomias elucens": {
+            "prevented": 0,
+            "added": 1
+          },
+          "Scomberomorus queenslandicus": {
+            "prevented": 0,
+            "added": 2
+          }
+        }
+      }
+    },
+    "feature_shifts": {
+      "calibration": {
+        "known": {
+          "queries": 360,
+          "top_species_changed": 0,
+          "same_top_and_complete_comparability": 259,
+          "reference_variation_increased": 130,
+          "query_outside_alleles_decreased": 33,
+          "variation_monotonicity_violations": 0,
+          "outside_alleles_monotonicity_violations": 0,
+          "same_candidate_pair_and_complete_comparability": 140,
+          "observed_diagnostic_positions_decreased": 56,
+          "diagnostic_monotonicity_violations": 0,
+          "all_reference_overlap_at_least_80_percent": {
+            "2": 357,
+            "4": 354
+          }
+        },
+        "unknown": {
+          "queries": 600,
+          "top_species_changed": 73,
+          "same_top_and_complete_comparability": 175,
+          "reference_variation_increased": 58,
+          "query_outside_alleles_decreased": 22,
+          "variation_monotonicity_violations": 0,
+          "outside_alleles_monotonicity_violations": 0,
+          "same_candidate_pair_and_complete_comparability": 85,
+          "observed_diagnostic_positions_decreased": 45,
+          "diagnostic_monotonicity_violations": 0,
+          "all_reference_overlap_at_least_80_percent": {
+            "2": 597,
+            "4": 593
+          }
+        }
+      },
+      "validation": {
+        "known": {
+          "queries": 300,
+          "top_species_changed": 0,
+          "same_top_and_complete_comparability": 214,
+          "reference_variation_increased": 107,
+          "query_outside_alleles_decreased": 44,
+          "variation_monotonicity_violations": 0,
+          "outside_alleles_monotonicity_violations": 0,
+          "same_candidate_pair_and_complete_comparability": 87,
+          "observed_diagnostic_positions_decreased": 33,
+          "diagnostic_monotonicity_violations": 0,
+          "all_reference_overlap_at_least_80_percent": {
+            "2": 300,
+            "4": 297
+          }
+        },
+        "unknown": {
+          "queries": 600,
+          "top_species_changed": 32,
+          "same_top_and_complete_comparability": 259,
+          "reference_variation_increased": 123,
+          "query_outside_alleles_decreased": 57,
+          "variation_monotonicity_violations": 0,
+          "outside_alleles_monotonicity_violations": 0,
+          "same_candidate_pair_and_complete_comparability": 111,
+          "observed_diagnostic_positions_decreased": 51,
+          "diagnostic_monotonicity_violations": 0,
+          "all_reference_overlap_at_least_80_percent": {
+            "2": 600,
+            "4": 600
+          }
+        }
+      }
+    },
+    "note": "Descriptive after validation. These are conditional feature shifts, not causal attribution of model errors. No thresholds were retuned."
+  }
+}

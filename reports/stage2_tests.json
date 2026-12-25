@@ -1,0 +1,8 @@
+{
+  "tests_run": 20,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "successful": true,
+  "scope": "Data invariants, simulation provenance, fold separation, decision gates, macro metrics, frozen-policy reference binding and development cache integrity."
+}

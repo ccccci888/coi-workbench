@@ -1,0 +1,105 @@
+// Local QA only: npm install --no-save --package-lock=false playwright-core@1.58.2
+import { chromium } from 'playwright-core';
+import { mkdir, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+const output=path.resolve(process.env.COI_QA_OUTPUT||'var/qa');await mkdir(output,{recursive:true});
+const browser=await chromium.launch({channel:'msedge',headless:true});
+const page=await browser.newPage({viewport:{width:1440,height:1050},acceptDownloads:true});
+const errors=[];page.on('pageerror',error=>errors.push(error.message));
+page.on('console',message=>{if(message.type()==='error')errors.push(message.text());});
+const base=process.env.COI_QA_URL||'http://127.0.0.1:8787';
+const check=(condition,message)=>{if(!condition)throw new Error(message);};
+try{
+  await page.goto(base);
+  await page.locator('.hero-copy h1').waitFor({state:'visible'});
+  // The label-conflict example and its expected outcomes are frozen against the 66-species experiment.
+  await page.locator('#run-form .advanced-input summary').click();
+  await page.locator('#reference-library').selectOption('coi-r66-v1');
+  await page.locator('#run-form .advanced-input summary').click();
+  check(await page.locator('#composer').isVisible(),'Home should open directly to sequence input');
+  await page.screenshot({path:path.join(output,'workbench-overview.png')});
+  await page.getByRole('button',{name:'识别鱼类',exact:true}).click();
+  await page.getByText('请先选择一个 FASTA 文件。').waitFor();
+  const examples=await (await page.request.get(`${base}/api/examples`)).json();
+  const example=examples[0];
+  const waitForResult=async () => {
+    await page.locator('#result .query-button').first().waitFor({timeout:90000});
+  };
+  await page.getByRole('button',{name:'粘贴序列',exact:true}).click();
+  await page.locator('#fasta').fill(example.sequence);
+  await page.getByRole('button',{name:'识别鱼类',exact:true}).click();
+  await waitForResult();
+  check((await page.locator('.query-id').first().textContent()).includes('fish_sample'),'Raw paste was not recognized');
+  await page.getByRole('link',{name:'识别另一份序列'}).click();
+  await page.getByRole('button',{name:'上传 FASTA',exact:true}).click();
+  const fasta=`>uploaded_fish\n${example.sequence}\n`;
+  await page.locator('#file').setInputFiles({name:'sample.fasta',mimeType:'text/plain',buffer:Buffer.from(fasta)});
+  await page.getByText('sample.fasta',{exact:true}).waitFor();
+  await page.getByRole('button',{name:'识别鱼类',exact:true}).click();
+  await waitForResult();
+  check((await page.locator('.query-id').first().textContent()).includes('uploaded_fish'),'FASTA upload was not recognized');
+  await page.getByRole('link',{name:'识别另一份序列'}).click();
+  const created=page.waitForResponse(r=>r.url()===base+'/api/runs'&&r.request().method()==='POST');
+  await page.getByRole('button',{name:'用真实鱼类示例试跑',exact:true}).click();
+  const createdJob=await (await created).json();
+  await page.waitForFunction(id=>document.querySelector('#results').dataset.runId===id,createdJob.id);
+  await page.locator('.query-button').first().waitFor({timeout:90000});
+  check(await page.locator('.query-button').count()===3,'Expected 3 real outputs');
+  await page.getByRole('button',{name:/有复核提示/}).click();
+  check(await page.locator('.query-button').count()===2,'Review shortcut did not filter samples');
+  await page.locator('[data-query="q000002"]').click();
+  await page.locator('#detail').getByText('与原始标签冲突',{exact:true}).waitFor();
+  check((await page.locator('.decision-card strong').textContent()).includes('Synaphobranchus brevidorsalis'),'Expected the known label-conflict candidate');
+  check(!await page.locator('#composer').isVisible(),'Completed result should take priority over composer');
+  check(await page.getByRole('tab').count()===4,'Expected four evidence tabs');
+  await page.getByRole('tab',{name:'序列比对',exact:true}).click();
+  await page.locator('.alignment').waitFor({state:'visible'});
+  await page.getByRole('tab',{name:'模型对照',exact:true}).click();
+  check(await page.locator('#detail-panel-methods tbody tr').count()===3,'Missing comparison methods');
+  await page.getByRole('tab',{name:'候选证据',exact:true}).click();
+  await page.getByRole('button',{name:'收起侧栏',exact:true}).click();
+  check(await page.locator('body').evaluate(el=>el.classList.contains('nav-collapsed')),'Sidebar did not collapse');
+  await page.getByRole('button',{name:'展开侧栏',exact:true}).click();
+  await page.waitForFunction(()=>document.querySelector('.sidebar').getBoundingClientRect().width>=220);
+  await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));
+  await page.screenshot({path:path.join(output,'workbench-desktop.png'),fullPage:true});
+  await page.getByRole('button',{name:'记录复核',exact:true}).click();
+  await page.locator('#reviewer').fill('本地验收');
+  await page.locator('#review-note').fill('原始标签与参考库候选冲突，保留待定，需要进一步检查标本来源与近缘参考。');
+  await page.getByRole('button',{name:'保存复核记录'}).click();
+  await page.locator('.review-entry').first().waitFor();
+  check((await page.locator('.decision-card strong').textContent()).includes('Synaphobranchus brevidorsalis'),'Review overwrote machine output');
+  const downloadWait=page.waitForEvent('download');await page.getByRole('link',{name:'导出证据包'}).click();
+  const download=await downloadWait;await download.saveAs(path.join(output,'evidence.zip'));
+  const href=await page.getByRole('link',{name:'导出证据包'}).getAttribute('href');
+  const id=href.split('/')[3];await writeFile(path.join(output,'run-id.txt'),id);
+  await page.getByRole('link',{name:'研究与验证'}).click();
+  await page.locator('#models').waitFor({state:'visible'});
+  await page.getByRole('link',{name:'打开 DNA 对比'}).waitFor();
+  await page.getByText('66 种实验库对照',{exact:true}).click();
+  check(await page.locator('.legacy-validation tbody tr').count()===3,'Missing legacy validation results');
+  await page.getByText('66 种实验库对照',{exact:true}).click();
+  await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));
+  await page.screenshot({path:path.join(output,'workbench-models.png'),fullPage:true});
+  await page.setViewportSize({width:390,height:844});await page.getByRole('link',{name:'识别鱼类',exact:true}).click();
+  await page.screenshot({path:path.join(output,'workbench-mobile.png'),fullPage:true});
+  check(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Mobile horizontal overflow');
+  await page.getByRole('link',{name:'分析记录',exact:true}).click();
+  await page.locator(`#jobs a[href="#result/${id}"]`).click();
+  await page.reload();await page.locator('.query-button').first().waitFor();
+  await page.locator('[data-query="q000002"]').click();await page.getByRole('tab',{name:'人工复核',exact:true}).click();await page.locator('.review-entry').first().waitFor();
+  for(const width of [320,390,768,1024,1440]){
+    await page.setViewportSize({width,height:900});
+    for(const route of ['analysis','comparison','history','models','reference',`result/${id}`]){
+      await page.goto(`${base}/#${route}`);await page.locator(`#${route.split('/')[0]}`).waitFor({state:'visible'});
+      if(route.startsWith('result/')) await waitForResult();
+      check(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`Overflow at ${width}px on ${route}`);
+    }
+  }
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto(`${base}/#analysis`);
+  check(await page.locator('.hero-glow').evaluate(el=>getComputedStyle(el).animationName==='none'),'Reduced motion did not stop the hero animation');
+  check(errors.length===0,JSON.stringify(errors));
+  await writeFile(path.join(output,'browser-check.json'),JSON.stringify({passed:true,run_id:id,queries:3,label_conflict:true,review_persisted:true,export_downloaded:true,mobile_no_overflow:true,evidence_tabs:4,sidebar_collapse:true,responsive_widths:[320,390,768,1024,1440],browser_errors:errors},null,2));
+  console.log(JSON.stringify({passed:true,run_id:id,output}));
+}finally{await browser.close();}

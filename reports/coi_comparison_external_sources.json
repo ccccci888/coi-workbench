@@ -1,0 +1,178 @@
+[
+  {
+    "accession": "ON934124.1",
+    "target_species": "Salmo salar",
+    "country": "Switzerland: Moehlinbach",
+    "voucher": "PF166660",
+    "publication": {
+      "study_key": "PMID:35946161",
+      "title": "Climate, immigration and speciation shape terrestrial and aquatic biodiversity in the European Alps",
+      "authors": "Jardim de Queiroz,L., Doenz,C.J., Altermatt,F., Alther,R., Borko,S., Brodersen,J., Gossner,M.M., Graham,C., Matthews,B., McFadden,I.R., Pellissier,L., Schmitt,T., Selz,O.M., Villalba,S., Ruber,L., Zimmermann,N.E. and Seehausen,O.",
+      "journal": "Proc Biol Sci 289 (1980), 20221020 (2022)",
+      "pmid": "35946161"
+    },
+    "query_length": 655,
+    "sequence_group": "11675d5b5d6a3e0b94c96ca0a34f6618e6d174643bbd5776791af1ac7ef606f9",
+    "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/ON934124.1"
+  },
+  {
+    "accession": "OR878181.1",
+    "target_species": "Salmo salar",
+    "country": "Russia: Arkhangelsk Oblast, Onega Peninsula",
+    "voucher": "RMBH FOP40",
+    "publication": {
+      "study_key": "TITLE:320838c591834f6150df",
+      "title": "Population status and host fishes of the freshwater pearl mussel in the eastern part of the Onega Peninsula, Northern European Russia",
+      "authors": "Konopleva,E.S., Vikhrev,I.V., Chelpanovskaya,O.A., Dvoryankin,G.A., Futoran,P.A., Gofarov,M.Y., Kondakov,A.V. and Bolotov,I.N.",
+      "journal": "Limnologica 107, 126184 (2024)",
+      "pmid": ""
+    },
+    "query_length": 657,
+    "sequence_group": "0f996a671dd363d3f92afdc4fa43501f14860a46e37e97a19dbe5966ec43655c",
+    "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/OR878181.1"
+  },
+  {
+    "accession": "MN850431.1",
+    "target_species": "Oncorhynchus mykiss",
+    "country": "China",
+    "voucher": "Omyk2-1",
+    "publication": {
+      "study_key": "TITLE:d04d2e0f08fe4cbd8e01",
+      "title": "Tracing Atlantic Salmon (Salmo salar) in Processed Fish Products Using the Novel Loop-Mediated Isothermal Amplification (LAMP) and PCR Assays",
+      "authors": "Xiong,X., Huang,M., Xu,W., Cao,M., Li,Y. and Xiong,X.",
+      "journal": "Food Anal Methods 13 (6), 1235-1245 (2020)",
+      "pmid": ""
+    },
+    "query_length": 653,
+    "sequence_group": "d8612be1c937202d5685ca95d14a8b195c0ed487be9bbe2710a263d6c54b9545",
+    "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/MN850431.1"
+  },
+  {
+    "accession": "MW649706.1",
+    "target_species": "Oncorhynchus mykiss",
+    "country": "Uzbekistan: Surxondaryo Region, Tupalang River",
+    "voucher": "SWU704",
+    "publication": {
+      "study_key": "PMID:34413445",
+      "title": "Molecular diversity of Uzbekistan's fishes assessed with DNA barcoding",
+      "authors": "Sheraliev,B. and Peng,Z.",
+      "journal": "Sci Rep 11 (1), 16894 (2021)",
+      "pmid": "34413445"
+    },
+    "query_length": 682,
+    "sequence_group": "34759ed22bb86fd5aadae4f2718d6640c098130496025e974831279e3f83cb10",
+    "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/MW649706.1"
+  },
+  {
+    "accession": "ON097524.1",
+    "target_species": "Oncorhynchus mykiss",
+    "country": "Austria: Tyrol, Kufstein, Langkampfen, Inn",
+    "voucher": "Fish522",
+    "publication": {
+      "study_key": "PMID:35679240",
+      "title": "A comprehensive DNA barcode inventory of Austria's fish species",
+      "authors": "Zangl,L., Schaffer,S., Daill,D., Friedrich,T., Gessl,W., Mladinic,M., Sturmbauer,C., Wanzenbock,J., Weiss,S.J. and Koblmuller,S.",
+      "journal": "PLoS One 17 (6), e0268694 (2022)",
+      "pmid": "35679240"
+    },
+    "query_length": 651,
+    "sequence_group": "d79bdd960dcec3df0e528549d87c49cd98568de29bac29117af24289847c105b",
+    "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/ON097524.1"
+  },
+  {
+    "accession": "HM007768.1",
+    "target_species": "Thunnus albacares",
+    "country": "South Africa",
+    "voucher": "US<ZAF>:09059",
+    "publication": {
+      "study_key": "PMID:21689383",
+      "title": "Establishment of a mitochondrial DNA sequence database for the identification of fish species commercially available in South Africa",
+      "authors": "Cawthorn,D.M., Steinman,H.A. and Corli Witthuhn,R.",
+      "journal": "Mol Ecol Resour 11 (6), 979-991 (2011)",
+      "pmid": "21689383"
+    },
+    "query_length": 663,
+    "sequence_group": "b76faf2b72b82d64ec1ed937bcbdd58b8612ab4280487956e8f38e9d1bfe913e",
+    "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/HM007768.1"
+  },
+  {
+    "accession": "KC015954.1",
+    "target_species": "Thunnus albacares",
+    "country": "Canada: Nova Scotia",
+    "voucher": "05-659",
+    "publication": {
+      "study_key": "PMID:23253798",
+      "title": "Barcoding Atlantic Canada's commonly encountered marine fishes",
+      "authors": "McCusker,M.R., Denti,D., Van Guelpen,L., Kenchington,E. and Bentzen,P.",
+      "journal": "Mol Ecol Resour 13 (2), 177-188 (2013)",
+      "pmid": "23253798"
+    },
+    "query_length": 652,
+    "sequence_group": "d17bc6bea2ea11ae461e93b1f026ccdd54d1deee4372fde2c1d3317c515bcf3c",
+    "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/KC015954.1"
+  },
+  {
+    "accession": "KP975854.1",
+    "target_species": "Thunnus albacares",
+    "country": "France: Departement code 94",
+    "voucher": "FLID083",
+    "publication": {
+      "study_key": "TITLE:f7dd064e410e03440873",
+      "title": "Fish mislabelling in France: substitution rates and retail types",
+      "authors": "Benard-Capelle,J., Guillonneau,V., Nouvian,C., Fournier,N., Le Loet,K. and Dettai,A.",
+      "journal": "PeerJ 2, e714 (2015)",
+      "pmid": ""
+    },
+    "query_length": 612,
+    "sequence_group": "59a39639c7f21ced04a99ec81bc6c26ab74fd8c9f5c2ca0cdeac4de28e20410c",
+    "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/KP975854.1"
+  },
+  {
+    "accession": "HQ611138.1",
+    "target_species": "Thunnus obesus",
+    "country": "South Africa",
+    "voucher": "09016A",
+    "publication": {
+      "study_key": "PMID:21689383",
+      "title": "Establishment of a mitochondrial DNA sequence database for the identification of fish species commercially available in South Africa",
+      "authors": "Cawthorn,D.M., Steinman,H.A. and Corli Witthuhn,R.",
+      "journal": "Mol Ecol Resour 11 (6), 979-991 (2011)",
+      "pmid": "21689383"
+    },
+    "query_length": 657,
+    "sequence_group": "eae216ed1fa9371214d2e8592efa82eae271ee486caefe4f5e869993ba2ae984",
+    "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/HQ611138.1"
+  },
+  {
+    "accession": "KU168624.1",
+    "target_species": "Thunnus obesus",
+    "country": "United Kingdom",
+    "voucher": "TA3",
+    "publication": {
+      "study_key": "PMID:27069819",
+      "title": "Sushi barcoding in the UK: another kettle of fish",
+      "authors": "Vandamme,S.G., Griffiths,A.M., Taylor,S.A., Di Muri,C., Hankard,E.A., Towne,J.A., Watson,M. and Mariani,S.",
+      "journal": "PeerJ 4, E1891 (2016)",
+      "pmid": "27069819"
+    },
+    "query_length": 671,
+    "sequence_group": "595e061dc44a1c6901220e01701bd9dbb6d6a58ae5d047f600f5b36116a55f44",
+    "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/KU168624.1"
+  },
+  {
+    "accession": "KY656482.1",
+    "target_species": "Thunnus obesus",
+    "country": "USA: Washington, DC",
+    "voucher": "5B",
+    "publication": {
+      "study_key": "PMID:28462038",
+      "title": "DNA Barcoding analysis of seafood accuracy in Washington, D.C. restaurants",
+      "authors": "Stern,D.B., Castro Nallar,E., Rathod,J. and Crandall,K.A.",
+      "journal": "PeerJ 5, E3234 (2017)",
+      "pmid": "28462038"
+    },
+    "query_length": 640,
+    "sequence_group": "ea70f22c5639440ed76e050275996929d606e96269695fed355741bd78c78601",
+    "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/KY656482.1"
+  }
+]

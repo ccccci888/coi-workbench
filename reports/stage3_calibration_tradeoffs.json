@@ -1,0 +1,10 @@
+{
+  "hard_fixed": {
+    "maximum_masked_rejection_rate": 1.0,
+    "highest_known_correct_rate_at_that_rejection": 0.35000000000000003
+  },
+  "hard_evidence": {
+    "maximum_masked_rejection_rate": 1.0,
+    "highest_known_correct_rate_at_that_rejection": 0.35000000000000003
+  }
+}

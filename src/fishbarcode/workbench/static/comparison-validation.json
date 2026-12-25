@@ -1,0 +1,147 @@
+{
+  "reference_version": "coi-expanded-v1",
+  "snapshot_sha256": "b6652a84953c4605d237dc9d01b8f67434ec704099465e6e1b093fce395194fd",
+  "comparisons": [
+    {
+      "left": "Salmo salar",
+      "right": "Oncorhynchus mykiss",
+      "anchor": "FOAD093-05",
+      "diagnostic_count": 85,
+      "observations": [
+        {
+          "accession": "ON934124.1",
+          "species": "Salmo salar",
+          "uncovered_positions": [],
+          "disagreements": [
+            {
+              "position": 427,
+              "reference": "G",
+              "external": "T"
+            },
+            {
+              "position": 445,
+              "reference": "C",
+              "external": "T"
+            },
+            {
+              "position": 628,
+              "reference": "G",
+              "external": "A"
+            }
+          ],
+          "matching_sites": 82
+        },
+        {
+          "accession": "OR878181.1",
+          "species": "Salmo salar",
+          "uncovered_positions": [],
+          "disagreements": [
+            {
+              "position": 427,
+              "reference": "G",
+              "external": "T"
+            },
+            {
+              "position": 445,
+              "reference": "C",
+              "external": "T"
+            },
+            {
+              "position": 628,
+              "reference": "G",
+              "external": "A"
+            }
+          ],
+          "matching_sites": 82
+        },
+        {
+          "accession": "MN850431.1",
+          "species": "Oncorhynchus mykiss",
+          "uncovered_positions": [],
+          "disagreements": [],
+          "matching_sites": 85
+        },
+        {
+          "accession": "MW649706.1",
+          "species": "Oncorhynchus mykiss",
+          "uncovered_positions": [],
+          "disagreements": [
+            {
+              "position": 241,
+              "reference": "A",
+              "external": "G"
+            }
+          ],
+          "matching_sites": 84
+        },
+        {
+          "accession": "ON097524.1",
+          "species": "Oncorhynchus mykiss",
+          "uncovered_positions": [],
+          "disagreements": [],
+          "matching_sites": 85
+        }
+      ]
+    },
+    {
+      "left": "Thunnus albacares",
+      "right": "Thunnus obesus",
+      "anchor": "FOA869-04",
+      "diagnostic_count": 2,
+      "observations": [
+        {
+          "accession": "HM007768.1",
+          "species": "Thunnus albacares",
+          "uncovered_positions": [],
+          "disagreements": [],
+          "matching_sites": 2
+        },
+        {
+          "accession": "KC015954.1",
+          "species": "Thunnus albacares",
+          "uncovered_positions": [],
+          "disagreements": [],
+          "matching_sites": 2
+        },
+        {
+          "accession": "KP975854.1",
+          "species": "Thunnus albacares",
+          "uncovered_positions": [
+            4
+          ],
+          "disagreements": [],
+          "matching_sites": 1
+        },
+        {
+          "accession": "HQ611138.1",
+          "species": "Thunnus obesus",
+          "uncovered_positions": [],
+          "disagreements": [
+            {
+              "position": 400,
+              "reference": "G",
+              "external": "C"
+            }
+          ],
+          "matching_sites": 1
+        },
+        {
+          "accession": "KU168624.1",
+          "species": "Thunnus obesus",
+          "uncovered_positions": [
+            4
+          ],
+          "disagreements": [],
+          "matching_sites": 1
+        },
+        {
+          "accession": "KY656482.1",
+          "species": "Thunnus obesus",
+          "uncovered_positions": [],
+          "disagreements": [],
+          "matching_sites": 2
+        }
+      ]
+    }
+  ]
+}

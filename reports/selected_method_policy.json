@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "default_method": "tie_guard",
+  "reference_sha256": "f299c84de0f0cf3ccebb5b9ebdea06c1a234888519fc5e61deb4283f8e7a3da2",
+  "reference_metadata_sha256": "f52a5e6bb07499a38e8174e9528c318f142f0612002bd056d999b8d1a634fa80",
+  "evaluated_query_length_bp": [
+    100,
+    708
+  ],
+  "policies": {
+    "tie_guard": {
+      "kind": "tie_guard",
+      "thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      }
+    }
+  },
+  "scope": "Selected prototype rule for this exact 264-reference snapshot; observed query lengths/scenarios only, not a universal species boundary or external reliability guarantee.",
+  "selection_report": "docs/mature_method_selection.md",
+  "mature_comparison_sha256": "57aefca511519dc3d6bfc5ca0d09141b2065ca5bef304e62c2b74449e71854ea"
+}

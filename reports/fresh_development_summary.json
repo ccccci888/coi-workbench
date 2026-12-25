@@ -1,0 +1,938 @@
+{
+  "scope": "Prospective within-collection development validation using taxa not used in earlier experiments; not external validation and not the original final test.",
+  "training_manifest_sha256": "f4e7d983c74016bad252feb003ce2172ab25c982a21895868706c04300cac034",
+  "panel_manifest_sha256": "1dac2f86c8302cc939e868ccd5c705a17275c0a638b5b4e948c436dcab02e248",
+  "known_retrieval_ceiling_validation": 0.9566666666666667,
+  "validation": {
+    "lr_base": {
+      "queries": 1200,
+      "parents": 120,
+      "known_queries": 600,
+      "unknown_queries": 600,
+      "known_species": 60,
+      "unknown_species": 30,
+      "known_correct_assignments": 561,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 561,
+      "unknown_false_assignments": 46,
+      "known_correct_assignment_rate_micro": 0.935,
+      "known_correct_assignment_rate_macro_species": 0.935,
+      "known_assignment_coverage_macro_species": 0.935,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.07666666666666666,
+      "unknown_false_assignment_rate_macro_species": 0.07666666666666667,
+      "balanced_utility": 0.9291666666666667,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.15333333333333335,
+        "novel_genus_unknown": 0.0
+      }
+    },
+    "lr_local": {
+      "queries": 1200,
+      "parents": 120,
+      "known_queries": 600,
+      "unknown_queries": 600,
+      "known_species": 60,
+      "unknown_species": 30,
+      "known_correct_assignments": 560,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 560,
+      "unknown_false_assignments": 43,
+      "known_correct_assignment_rate_micro": 0.9333333333333333,
+      "known_correct_assignment_rate_macro_species": 0.9333333333333333,
+      "known_assignment_coverage_macro_species": 0.9333333333333333,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.07166666666666667,
+      "unknown_false_assignment_rate_macro_species": 0.07166666666666667,
+      "balanced_utility": 0.9308333333333333,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.14333333333333334,
+        "novel_genus_unknown": 0.0
+      }
+    },
+    "lr_local_hard": {
+      "queries": 1200,
+      "parents": 120,
+      "known_queries": 600,
+      "unknown_queries": 600,
+      "known_species": 60,
+      "unknown_species": 30,
+      "known_correct_assignments": 562,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 562,
+      "unknown_false_assignments": 56,
+      "known_correct_assignment_rate_micro": 0.9366666666666666,
+      "known_correct_assignment_rate_macro_species": 0.9366666666666666,
+      "known_assignment_coverage_macro_species": 0.9366666666666666,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.09333333333333334,
+      "unknown_false_assignment_rate_macro_species": 0.09333333333333334,
+      "balanced_utility": 0.9216666666666666,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.18666666666666668,
+        "novel_genus_unknown": 0.0
+      }
+    },
+    "rf_base_hard": {
+      "queries": 1200,
+      "parents": 120,
+      "known_queries": 600,
+      "unknown_queries": 600,
+      "known_species": 60,
+      "unknown_species": 30,
+      "known_correct_assignments": 561,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 561,
+      "unknown_false_assignments": 53,
+      "known_correct_assignment_rate_micro": 0.935,
+      "known_correct_assignment_rate_macro_species": 0.935,
+      "known_assignment_coverage_macro_species": 0.935,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.08833333333333333,
+      "unknown_false_assignment_rate_macro_species": 0.08833333333333333,
+      "balanced_utility": 0.9233333333333333,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.17666666666666667,
+        "novel_genus_unknown": 0.0
+      }
+    },
+    "rf_local_hard": {
+      "queries": 1200,
+      "parents": 120,
+      "known_queries": 600,
+      "unknown_queries": 600,
+      "known_species": 60,
+      "unknown_species": 30,
+      "known_correct_assignments": 560,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 560,
+      "unknown_false_assignments": 53,
+      "known_correct_assignment_rate_micro": 0.9333333333333333,
+      "known_correct_assignment_rate_macro_species": 0.9333333333333333,
+      "known_assignment_coverage_macro_species": 0.9333333333333333,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.08833333333333333,
+      "unknown_false_assignment_rate_macro_species": 0.08833333333333333,
+      "balanced_utility": 0.9225,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.17666666666666667,
+        "novel_genus_unknown": 0.0
+      }
+    },
+    "rule_transferred": {
+      "queries": 1200,
+      "parents": 120,
+      "known_queries": 600,
+      "unknown_queries": 600,
+      "known_species": 60,
+      "unknown_species": 30,
+      "known_correct_assignments": 565,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 565,
+      "unknown_false_assignments": 63,
+      "known_correct_assignment_rate_micro": 0.9416666666666667,
+      "known_correct_assignment_rate_macro_species": 0.9416666666666667,
+      "known_assignment_coverage_macro_species": 0.9416666666666667,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.105,
+      "unknown_false_assignment_rate_macro_species": 0.105,
+      "balanced_utility": 0.9183333333333333,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.21,
+        "novel_genus_unknown": 0.0
+      }
+    },
+    "rule_tuned": {
+      "queries": 1200,
+      "parents": 120,
+      "known_queries": 600,
+      "unknown_queries": 600,
+      "known_species": 60,
+      "unknown_species": 30,
+      "known_correct_assignments": 565,
+      "known_wrong_assignments": 0,
+      "known_assigned_queries": 565,
+      "unknown_false_assignments": 63,
+      "known_correct_assignment_rate_micro": 0.9416666666666667,
+      "known_correct_assignment_rate_macro_species": 0.9416666666666667,
+      "known_assignment_coverage_macro_species": 0.9416666666666667,
+      "known_assigned_accuracy_micro": 1.0,
+      "unknown_false_assignment_rate_micro": 0.105,
+      "unknown_false_assignment_rate_macro_species": 0.105,
+      "balanced_utility": 0.9183333333333333,
+      "unknown_false_assignment_by_stratum_macro_species": {
+        "congeneric_unknown": 0.21,
+        "novel_genus_unknown": 0.0
+      }
+    }
+  },
+  "comparisons": {
+    "primary_local_feature_increment": {
+      "balanced_utility_difference": -0.0008333333333333526,
+      "percentile_interval_95": [
+        -0.0025000000000000005,
+        0.0
+      ],
+      "replicates": 1000,
+      "genus_clusters": 45,
+      "resampling": "Paired genera, stratified triple/pair/novel; all descendants together",
+      "caution": "Prespecified within-collection development comparison, not external generalization or a multiple-comparison-adjusted claim."
+    },
+    "secondary_vs_tuned_rule": {
+      "balanced_utility_difference": 0.004166666666666652,
+      "percentile_interval_95": [
+        -0.005000000000000001,
+        0.014166666666666666
+      ],
+      "replicates": 1000,
+      "genus_clusters": 45,
+      "resampling": "Paired genera, stratified triple/pair/novel; all descendants together",
+      "caution": "Prespecified within-collection development comparison, not external generalization or a multiple-comparison-adjusted claim."
+    }
+  },
+  "original_final_test_evaluated": false,
+  "output_sha256": {
+    "validation_decisions.tsv": "8c6f754577af79df143a10060be6e7b40ea079995aff434b20e100831d3c470c",
+    "per_species.tsv": "ebd0467f3f1419d1489f4b18add0999b755a0e86553fa48fa3adb527a42b7412",
+    "per_scenario.json": "06d7a4b832aad24b825ef3a388036c7c6738d0a0f3c8f585739108baef92f84d"
+  },
+  "limitations": [
+    "Single collection and convenience taxon selection; no external validation.",
+    "Only one window per length and substitution noise; 120 parents, not 1200 independent specimens.",
+    "Known-correct operating floor is a calibration constraint, not a validation guarantee.",
+    "Reference labels are available to retrieval; outer disjointness applies to query genera.",
+    "Curated exact cross-species sequence conflicts were excluded upstream.",
+    "Binary candidate verifier; proposed features are not established scientific novelty."
+  ],
+  "training": {
+    "protocol_sha256": "25741feb90455963c1ed4d55b6ab5aebe659036357c55b0c0bea540f721ee4de",
+    "feature_manifest_sha256": "17d42473e68aeeaa6fd28e30de5a6b1873ef63fe01653959f3d53fe548cbe46f",
+    "runner_sha256": "1653db2b27e594722f73d248d7dcab87843516cb0e4265eb652a057911d0848e",
+    "pilot_runner_sha256": "4be41f1d03df945c20ff38d86859e1838c91461f705beed8523ed5b6c1f2aa8d",
+    "known_retrieval_ceiling_calibration": 0.9433333333333334,
+    "known_correct_floor": 0.8961666666666667,
+    "calibration_cases": 1800,
+    "common_operating_point_cases": 1200,
+    "models": {
+      "lr_base": {
+        "specification": {
+          "name": "lr_base",
+          "estimator": "logistic",
+          "features": "base",
+          "hard_cases": false
+        },
+        "features": [
+          "length_bp",
+          "top_identity",
+          "top_coverage",
+          "top_bits_per_base",
+          "species_margin",
+          "runner_observed"
+        ],
+        "threshold": 0.45,
+        "oof_operating_point": {
+          "threshold": 0.45,
+          "known_correct": 0.9316666666666666,
+          "unknown_false": 0.07333333333333333,
+          "balanced_utility": 0.9291666666666667
+        },
+        "training_cases": 1200,
+        "training_positives": 566,
+        "seconds": 0.37504239997360855,
+        "model_sha256": "37b55c6f203de2299d693b461ced33ff34b5eaab815762efd6db40b905d1d898",
+        "parameters": {
+          "coefficients": {
+            "length_bp": -0.022818094130252452,
+            "top_identity": 2.8686436828655917,
+            "top_coverage": 0.7401108599849267,
+            "top_bits_per_base": 2.9474966370133147,
+            "species_margin": 1.1636419104708329,
+            "runner_observed": 0.0
+          },
+          "scale": [
+            173.57495729311177,
+            0.06887962010959922,
+            0.018955266633830684,
+            0.31576686781408025,
+            0.13780655233070654,
+            1.0
+          ],
+          "mean": [
+            275.6191666666667,
+            0.9257643750000026,
+            0.9945818821165162,
+            1.466775573566498,
+            0.13359374594579318,
+            1.0
+          ]
+        },
+        "reload_verified": true
+      },
+      "lr_local": {
+        "specification": {
+          "name": "lr_local",
+          "estimator": "logistic",
+          "features": "local",
+          "hard_cases": false
+        },
+        "features": [
+          "length_bp",
+          "top_identity",
+          "top_coverage",
+          "top_bits_per_base",
+          "species_margin",
+          "runner_observed",
+          "reference_pair_divergence",
+          "reference_pair_overlap",
+          "reference_pair_observed",
+          "close_species_fraction",
+          "top5_score_entropy",
+          "top5_same_genus_fraction"
+        ],
+        "threshold": 0.36,
+        "oof_operating_point": {
+          "threshold": 0.36,
+          "known_correct": 0.9416666666666667,
+          "unknown_false": 0.07833333333333334,
+          "balanced_utility": 0.9316666666666666
+        },
+        "training_cases": 1200,
+        "training_positives": 566,
+        "seconds": 0.3643113999860361,
+        "model_sha256": "3233248bdccdabb4930fe903c378b80afd9e4609b04a0405c8f686e03f83da5e",
+        "parameters": {
+          "coefficients": {
+            "length_bp": -0.08603617872450808,
+            "top_identity": 2.186310729038258,
+            "top_coverage": 0.6465946008892763,
+            "top_bits_per_base": 2.211219510281344,
+            "species_margin": 2.5869761540136302,
+            "runner_observed": 0.0,
+            "reference_pair_divergence": -3.467402752930428,
+            "reference_pair_overlap": -0.04460761125176389,
+            "reference_pair_observed": 0.0,
+            "close_species_fraction": -0.9881210858300472,
+            "top5_score_entropy": -3.0666798697084965,
+            "top5_same_genus_fraction": 0.18764545589641485
+          },
+          "scale": [
+            173.57495729311177,
+            0.06887962010959922,
+            0.018955266633830684,
+            0.31576686781408025,
+            0.13780655233070654,
+            1.0,
+            0.06306092632424674,
+            0.02974056162047118,
+            1.0,
+            0.01160827231800768,
+            0.36675306194256196,
+            0.0907524104363076
+          ],
+          "mean": [
+            275.6191666666667,
+            0.9257643750000026,
+            0.9945818821165162,
+            1.466775573566498,
+            0.13359374594579318,
+            1.0,
+            0.1077883891380771,
+            0.9884847149060966,
+            1.0,
+            0.013483624079071532,
+            0.4379971127150223,
+            0.3419999999999934
+          ]
+        },
+        "reload_verified": true
+      },
+      "lr_local_hard": {
+        "specification": {
+          "name": "lr_local_hard",
+          "estimator": "logistic",
+          "features": "local",
+          "hard_cases": true
+        },
+        "features": [
+          "length_bp",
+          "top_identity",
+          "top_coverage",
+          "top_bits_per_base",
+          "species_margin",
+          "runner_observed",
+          "reference_pair_divergence",
+          "reference_pair_overlap",
+          "reference_pair_observed",
+          "close_species_fraction",
+          "top5_score_entropy",
+          "top5_same_genus_fraction"
+        ],
+        "threshold": 0.23,
+        "oof_operating_point": {
+          "threshold": 0.23,
+          "known_correct": 0.9366666666666666,
+          "unknown_false": 0.08,
+          "balanced_utility": 0.9283333333333332
+        },
+        "training_cases": 1800,
+        "training_positives": 566,
+        "seconds": 0.371810499986168,
+        "model_sha256": "4bf9c33e087e5bed01c941e57d69c0dfe8ed4c0c90c7569ad961a4ed7a1fa557",
+        "parameters": {
+          "coefficients": {
+            "length_bp": -0.3082718897206415,
+            "top_identity": 1.9001591184482685,
+            "top_coverage": 0.2772569859402235,
+            "top_bits_per_base": 1.8501970135496024,
+            "species_margin": 2.7529139079068212,
+            "runner_observed": 0.0,
+            "reference_pair_divergence": -2.9681520322481942,
+            "reference_pair_overlap": -0.013698650279323571,
+            "reference_pair_observed": 0.0,
+            "close_species_fraction": -1.510844973959062,
+            "top5_score_entropy": -2.2110907979968193,
+            "top5_same_genus_fraction": 1.8873243588359123
+          },
+          "scale": [
+            173.59988307158872,
+            0.0657194587140754,
+            0.01751471295238877,
+            0.30127871476077245,
+            0.14116362694152745,
+            1.0,
+            0.060984438629839446,
+            0.0271665353074348,
+            1.0,
+            0.01084982683720305,
+            0.37571487601369435,
+            0.09999944444290115
+          ],
+          "mean": [
+            275.6355555555556,
+            0.9181428666666676,
+            0.9942660497356538,
+            1.432018419399105,
+            0.14874290246167204,
+            1.0,
+            0.1251741245192271,
+            0.987611361160571,
+            1.0,
+            0.013085978951996646,
+            0.42916330109825934,
+            0.29966666666665814
+          ]
+        },
+        "reload_verified": true
+      },
+      "rf_base_hard": {
+        "specification": {
+          "name": "rf_base_hard",
+          "estimator": "forest",
+          "features": "base",
+          "hard_cases": true
+        },
+        "features": [
+          "length_bp",
+          "top_identity",
+          "top_coverage",
+          "top_bits_per_base",
+          "species_margin",
+          "runner_observed"
+        ],
+        "threshold": 0.4,
+        "oof_operating_point": {
+          "threshold": 0.4,
+          "known_correct": 0.93,
+          "unknown_false": 0.045,
+          "balanced_utility": 0.9425000000000001
+        },
+        "training_cases": 1800,
+        "training_positives": 566,
+        "seconds": 1.6234679999761283,
+        "model_sha256": "15288090b48111510f799224017a17ee2045d791c4ff4dffc86c6531521fac2c",
+        "parameters": {
+          "trees": 200,
+          "importance": {
+            "length_bp": 0.008094784130772626,
+            "top_identity": 0.3996011884547452,
+            "top_coverage": 0.05016565270731766,
+            "top_bits_per_base": 0.4172037086321674,
+            "species_margin": 0.12493466607499716,
+            "runner_observed": 0.0
+          }
+        },
+        "reload_verified": true
+      },
+      "rf_local_hard": {
+        "specification": {
+          "name": "rf_local_hard",
+          "estimator": "forest",
+          "features": "local",
+          "hard_cases": true
+        },
+        "features": [
+          "length_bp",
+          "top_identity",
+          "top_coverage",
+          "top_bits_per_base",
+          "species_margin",
+          "runner_observed",
+          "reference_pair_divergence",
+          "reference_pair_overlap",
+          "reference_pair_observed",
+          "close_species_fraction",
+          "top5_score_entropy",
+          "top5_same_genus_fraction"
+        ],
+        "threshold": 0.36,
+        "oof_operating_point": {
+          "threshold": 0.36,
+          "known_correct": 0.9316666666666666,
+          "unknown_false": 0.058333333333333334,
+          "balanced_utility": 0.9366666666666666
+        },
+        "training_cases": 1800,
+        "training_positives": 566,
+        "seconds": 1.5771722999634221,
+        "model_sha256": "7221c832fada0353e506dc7a1ac1aeee29d76ef6b4000c912d4b0b9a1381baa2",
+        "parameters": {
+          "trees": 200,
+          "importance": {
+            "length_bp": 0.007171630588505324,
+            "top_identity": 0.2684369904227394,
+            "top_coverage": 0.010235733625739736,
+            "top_bits_per_base": 0.3062782435462495,
+            "species_margin": 0.051988365235511376,
+            "runner_observed": 0.0,
+            "reference_pair_divergence": 0.05071506868730711,
+            "reference_pair_overlap": 0.008060671027755144,
+            "reference_pair_observed": 0.0,
+            "close_species_fraction": 0.0966466271031766,
+            "top5_score_entropy": 0.13007460417626132,
+            "top5_same_genus_fraction": 0.07039206558675448
+          }
+        },
+        "reload_verified": true
+      }
+    },
+    "rules": {
+      "rule_transferred": {
+        "identity": 95.0,
+        "coverage": 0.8
+      },
+      "rule_tuned": {
+        "identity": 95.0,
+        "coverage": 0.8,
+        "known_correct": 0.9366666666666666,
+        "unknown_false": 0.07833333333333334,
+        "balanced_utility": 0.9291666666666666
+      }
+    },
+    "versions": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "joblib": "1.6.0"
+    },
+    "validation_scored": false,
+    "file_sha256": {
+      "rules.json": "7b8f24c85b4b8cfb79743771de468a37415d5a3cc92fefa25289fd1be41eb34f",
+      "genus_folds.json": "afcb9e1f57bed7d02e7ed2fe4d776db74bcf5c659abed903d94be780141798e4",
+      "cross_validation_audit.json": "9b632e222dd212f5d0a2427c14240b0eae8b87cc530067ac0bcabfc389df66ca"
+    }
+  },
+  "audit": {
+    "checks": {
+      "frozen_runner_matches_execution": true,
+      "summary_bound_to_frozen_training": true,
+      "training_saved_before_validation_scoring": true,
+      "no_validation_targets_in_feature_file": true,
+      "expected_panel_size": true,
+      "outer_disjoint_genus": true,
+      "outer_disjoint_species": true,
+      "outer_disjoint_parent_id": true,
+      "outer_disjoint_sample_id": true,
+      "outer_disjoint_parent_sequence_group": true,
+      "outer_disjoint_derived_group": true,
+      "all_90_genera_previously_unused": true,
+      "reference_parent_disjoint_process_id": true,
+      "reference_parent_disjoint_sample_id": true,
+      "reference_parent_disjoint_sequence_group": true,
+      "inner_genus_disjoint_all_15_fits": true,
+      "inner_folds_never_use_outer_validation_genera": true,
+      "nonhard_fitting_excludes_masks": true,
+      "all_thresholds_meet_calibration_floor": true,
+      "expected_masked_training_views": true,
+      "mask_own_species_absent_from_saved_candidates": true,
+      "all_2400_sequences_match_recorded_fragment_and_noise": true,
+      "reference_contains_no_real_unknown_species": true,
+      "all_seven_metrics_reconcile_with_saved_decisions": true,
+      "all_five_fitted_models_finite_and_reproduce_saved_decisions": true,
+      "genus_bootstrap_identical_pair_zero": true,
+      "prespecified_paired_genus_intervals_reproduce": true,
+      "frozen_output_hashes_unchanged": true,
+      "previous_experiment_sources_unchanged": true,
+      "previous_pilot_features_and_models_unchanged": true
+    },
+    "models": {
+      "lr_base": {
+        "model_hash_verified": true,
+        "finite_scores": true,
+        "training_rows": 1200,
+        "scaler_fits_only_unweighted_training_rows": true,
+        "finite_nonnegative_variance": true,
+        "iterations": [
+          13
+        ],
+        "saved_decisions_reproduced_without_fitting": true
+      },
+      "lr_local": {
+        "model_hash_verified": true,
+        "finite_scores": true,
+        "training_rows": 1200,
+        "scaler_fits_only_unweighted_training_rows": true,
+        "finite_nonnegative_variance": true,
+        "iterations": [
+          21
+        ],
+        "saved_decisions_reproduced_without_fitting": true
+      },
+      "lr_local_hard": {
+        "model_hash_verified": true,
+        "finite_scores": true,
+        "training_rows": 1800,
+        "scaler_fits_only_unweighted_training_rows": true,
+        "finite_nonnegative_variance": true,
+        "iterations": [
+          22
+        ],
+        "saved_decisions_reproduced_without_fitting": true
+      },
+      "rf_base_hard": {
+        "model_hash_verified": true,
+        "finite_scores": true,
+        "training_rows": 1800,
+        "trained_trees": 200,
+        "saved_decisions_reproduced_without_fitting": true
+      },
+      "rf_local_hard": {
+        "model_hash_verified": true,
+        "finite_scores": true,
+        "training_rows": 1800,
+        "trained_trees": 200,
+        "saved_decisions_reproduced_without_fitting": true
+      }
+    },
+    "passed": 30,
+    "failed": [],
+    "original_final_test": "No original final query file loaded or predicted by these experiment/audit scripts."
+  },
+  "error_analysis": {
+    "rule_transferred": {
+      "unknown_errors": 63,
+      "affected_unknown_species": 5,
+      "same_genus_errors": 63,
+      "errors_with_top_identity_at_least_99_percent": 17,
+      "errors_by_species": {
+        "Canthigaster rivulata": 20,
+        "Centrophorus moluccensis": 13,
+        "Nezumia namatahi": 17,
+        "Rogadius mcgroutheri": 2,
+        "Thunnus orientalis": 11
+      },
+      "errors_by_scenario": {
+        "100_sub00": 7,
+        "100_sub01": 7,
+        "100_sub03": 4,
+        "200_sub00": 7,
+        "200_sub01": 7,
+        "200_sub03": 4,
+        "400_sub00": 8,
+        "400_sub01": 7,
+        "400_sub03": 5,
+        "full_sub00": 7
+      }
+    },
+    "rule_tuned": {
+      "unknown_errors": 63,
+      "affected_unknown_species": 5,
+      "same_genus_errors": 63,
+      "errors_with_top_identity_at_least_99_percent": 17,
+      "errors_by_species": {
+        "Canthigaster rivulata": 20,
+        "Centrophorus moluccensis": 13,
+        "Nezumia namatahi": 17,
+        "Rogadius mcgroutheri": 2,
+        "Thunnus orientalis": 11
+      },
+      "errors_by_scenario": {
+        "100_sub00": 7,
+        "100_sub01": 7,
+        "100_sub03": 4,
+        "200_sub00": 7,
+        "200_sub01": 7,
+        "200_sub03": 4,
+        "400_sub00": 8,
+        "400_sub01": 7,
+        "400_sub03": 5,
+        "full_sub00": 7
+      }
+    },
+    "lr_base": {
+      "unknown_errors": 46,
+      "affected_unknown_species": 5,
+      "same_genus_errors": 46,
+      "errors_with_top_identity_at_least_99_percent": 17,
+      "errors_by_species": {
+        "Canthigaster rivulata": 20,
+        "Centrophorus moluccensis": 3,
+        "Nezumia namatahi": 13,
+        "Rogadius mcgroutheri": 2,
+        "Thunnus orientalis": 8
+      },
+      "errors_by_scenario": {
+        "100_sub00": 5,
+        "100_sub01": 5,
+        "100_sub03": 3,
+        "200_sub00": 6,
+        "200_sub01": 5,
+        "200_sub03": 3,
+        "400_sub00": 6,
+        "400_sub01": 5,
+        "400_sub03": 3,
+        "full_sub00": 5
+      }
+    },
+    "lr_local": {
+      "unknown_errors": 43,
+      "affected_unknown_species": 3,
+      "same_genus_errors": 43,
+      "errors_with_top_identity_at_least_99_percent": 17,
+      "errors_by_species": {
+        "Canthigaster rivulata": 20,
+        "Nezumia namatahi": 15,
+        "Thunnus orientalis": 8
+      },
+      "errors_by_scenario": {
+        "100_sub00": 4,
+        "100_sub01": 4,
+        "100_sub03": 4,
+        "200_sub00": 5,
+        "200_sub01": 5,
+        "200_sub03": 3,
+        "400_sub00": 5,
+        "400_sub01": 5,
+        "400_sub03": 3,
+        "full_sub00": 5
+      }
+    },
+    "lr_local_hard": {
+      "unknown_errors": 56,
+      "affected_unknown_species": 6,
+      "same_genus_errors": 56,
+      "errors_with_top_identity_at_least_99_percent": 17,
+      "errors_by_species": {
+        "Canthigaster rivulata": 20,
+        "Centrophorus moluccensis": 7,
+        "Neotrygon australiae": 1,
+        "Nezumia namatahi": 17,
+        "Rogadius mcgroutheri": 2,
+        "Thunnus orientalis": 9
+      },
+      "errors_by_scenario": {
+        "100_sub00": 8,
+        "100_sub01": 6,
+        "100_sub03": 4,
+        "200_sub00": 6,
+        "200_sub01": 6,
+        "200_sub03": 5,
+        "400_sub00": 7,
+        "400_sub01": 5,
+        "400_sub03": 4,
+        "full_sub00": 5
+      }
+    },
+    "rf_base_hard": {
+      "unknown_errors": 53,
+      "affected_unknown_species": 5,
+      "same_genus_errors": 53,
+      "errors_with_top_identity_at_least_99_percent": 17,
+      "errors_by_species": {
+        "Canthigaster rivulata": 20,
+        "Centrophorus moluccensis": 8,
+        "Nezumia namatahi": 15,
+        "Rogadius mcgroutheri": 1,
+        "Thunnus orientalis": 9
+      },
+      "errors_by_scenario": {
+        "100_sub00": 7,
+        "100_sub01": 4,
+        "100_sub03": 4,
+        "200_sub00": 7,
+        "200_sub01": 5,
+        "200_sub03": 3,
+        "400_sub00": 7,
+        "400_sub01": 5,
+        "400_sub03": 4,
+        "full_sub00": 7
+      }
+    },
+    "rf_local_hard": {
+      "unknown_errors": 53,
+      "affected_unknown_species": 5,
+      "same_genus_errors": 53,
+      "errors_with_top_identity_at_least_99_percent": 17,
+      "errors_by_species": {
+        "Canthigaster rivulata": 20,
+        "Centrophorus moluccensis": 8,
+        "Nezumia namatahi": 15,
+        "Rogadius mcgroutheri": 1,
+        "Thunnus orientalis": 9
+      },
+      "errors_by_scenario": {
+        "100_sub00": 7,
+        "100_sub01": 4,
+        "100_sub03": 4,
+        "200_sub00": 7,
+        "200_sub01": 5,
+        "200_sub03": 3,
+        "400_sub00": 7,
+        "400_sub01": 5,
+        "400_sub03": 4,
+        "full_sub00": 7
+      }
+    },
+    "local_vs_base_rf": {
+      "known_correct_gained": 0,
+      "known_correct_lost": 1,
+      "unknown_errors_prevented": 0,
+      "unknown_errors_added": 0
+    },
+    "local_rf_vs_rule": {
+      "known_correct_gained": 0,
+      "known_correct_lost": 5,
+      "unknown_errors_prevented": 10,
+      "unknown_errors_added": 0
+    }
+  },
+  "protocol": {
+    "version": 1,
+    "seed": 2026120703,
+    "scope": "Prospective within-collection development validation using taxa not used in earlier experiments; not external validation and not the original final test.",
+    "exclude": "All genera represented in the original 100-species split manifest, including protected final species. No original final query file is loaded.",
+    "panel": {
+      "triple_genera": 30,
+      "pair_genera": 30,
+      "novel_unknown_genera": 30,
+      "reference_groups_per_species": 2,
+      "known_query_groups_per_species": 1,
+      "unknown_query_groups_per_species": 2
+    },
+    "selection": "Hash order with fixed seed: 30 genera with >=3 eligible species contribute two known and one unknown; 30 remaining genera with >=2 species contribute two known; 30 remaining genera contribute one unknown. Eligible species need >=3 connected specimen/exact-sequence groups.",
+    "outer_split": "Half of each genus category goes to calibration, half to fresh validation. Query genera, species, specimens and full sequence groups are disjoint between folds; a fixed shared annotated reference is available for retrieval.",
+    "inner_folds": "Three folds, round-robin genus groups within each calibration category; masked views stay with their original genus.",
+    "fragment_lengths_bp": [
+      100,
+      200,
+      400
+    ],
+    "substitution_rates": [
+      0.0,
+      0.01,
+      0.03
+    ],
+    "include_full_clean": true,
+    "windows_per_length_per_parent": 1,
+    "base_features": [
+      "length_bp",
+      "top_identity",
+      "top_coverage",
+      "top_bits_per_base",
+      "species_margin",
+      "runner_observed"
+    ],
+    "local_features": [
+      "reference_pair_divergence",
+      "reference_pair_overlap",
+      "reference_pair_observed",
+      "close_species_fraction",
+      "top5_score_entropy",
+      "top5_same_genus_fraction"
+    ],
+    "local_score_neighborhood_fraction": 0.03,
+    "local_entropy_temperature": 0.05,
+    "models": [
+      {
+        "name": "lr_base",
+        "estimator": "logistic",
+        "features": "base",
+        "hard_cases": false
+      },
+      {
+        "name": "lr_local",
+        "estimator": "logistic",
+        "features": "local",
+        "hard_cases": false
+      },
+      {
+        "name": "lr_local_hard",
+        "estimator": "logistic",
+        "features": "local",
+        "hard_cases": true
+      },
+      {
+        "name": "rf_base_hard",
+        "estimator": "forest",
+        "features": "base",
+        "hard_cases": true
+      },
+      {
+        "name": "rf_local_hard",
+        "estimator": "forest",
+        "features": "local",
+        "hard_cases": true
+      }
+    ],
+    "logistic": {
+      "C": 1.0,
+      "max_iter": 2000,
+      "solver": "lbfgs"
+    },
+    "forest": {
+      "n_estimators": 200,
+      "max_depth": 6,
+      "min_samples_leaf": 5,
+      "max_features": "sqrt",
+      "n_jobs": 2
+    },
+    "scaling": "Logistic StandardScaler fits unweighted training rows only; classifier uses species-balanced weights. This prespecified numerical change avoids the weighted constant-column rounding warnings in the pilot. All logistic arms use the same procedure.",
+    "weighting": "Same species budgets as pilot: 0.5 known/0.5 real unknown, or 0.5 known/0.25 real unknown/0.25 masked unknown; same total weight as original cases in the fitting fold.",
+    "threshold_selection": "Only common original calibration cases. Learned thresholds use genus-held-out OOF scores; rule thresholds use the same calibration labels. Maximize balanced utility with known-correct >=0.95 times the uniquely-correct retrieval ceiling.",
+    "known_retention_of_retrievable": 0.95,
+    "rule_identity_grid": [
+      95.0,
+      97.0,
+      98.0,
+      99.0,
+      99.5,
+      100.0
+    ],
+    "rule_coverage_grid": [
+      0.8,
+      0.9,
+      0.95
+    ],
+    "learned_threshold_grid": {
+      "start": 0.0,
+      "stop": 1.0,
+      "step": 0.01
+    },
+    "shared_guard": "No hits and cross-species equal top scores require review for every method.",
+    "primary_comparison": "RF local+hard minus RF base+hard: incremental local-feature contribution",
+    "secondary_comparison": "RF local+hard versus freshly tuned fixed rule",
+    "uncertainty": "1000 paired genus-cluster bootstrap draws, separately resampling triple, pair and novel-unknown genera; all query descendants remain together.",
+    "bootstrap_replicates": 1000,
+    "freeze_gate": "All model files, feature choices and score thresholds are saved before fresh-validation labels are scored. No validation result retuning.",
+    "limits": "One window per length, substitutions only, author taxonomic labels, curated convenience sample from one collection. Simulated masked cases retain original-database E-value filtering. No probability-calibration or scientific-novelty guarantee."
+  }
+}

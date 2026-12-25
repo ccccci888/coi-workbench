@@ -1,0 +1,48 @@
+{
+  "protocol_version": 1,
+  "seed": 2026120602,
+  "fragment_lengths_bp": [
+    100,
+    200,
+    400
+  ],
+  "substitution_rates": [
+    0.0,
+    0.01,
+    0.03
+  ],
+  "include_full_clean": true,
+  "windows_per_length_per_parent": 1,
+  "known_calibration_fraction": 0.5,
+  "unknown_calibration_species_per_stratum": 3,
+  "identity_grid_percent": [
+    95.0,
+    97.0,
+    98.0,
+    99.0,
+    99.5,
+    100.0
+  ],
+  "coverage_grid_fraction": [
+    0.8,
+    0.9,
+    0.95
+  ],
+  "species_margin_grid_fraction": [
+    0.0,
+    0.01,
+    0.03,
+    0.05,
+    0.1
+  ],
+  "length_bin_upper_bounds_bp": [
+    150,
+    300
+  ],
+  "adaptive_min_calibration_gain": 0.02,
+  "bootstrap_replicates": 1000,
+  "selection_objective": "0.5 * macro_species_known_correct_assignment_rate + 0.5 * (1 - macro_species_unknown_false_assignment_rate)",
+  "tie_break": "higher known correct assignment, then smaller margin, identity, and coverage thresholds",
+  "scope": "Only reference, dev_known and dev_unknown are loaded. Final test partitions are not evaluated.",
+  "simulation_limits": "One random window per length. Substitutions only, nested 1% and 3% masks; no indels or instrument quality model. Descendants remain with their parent."
+}

@@ -1,0 +1,198 @@
+{
+  "id": "coi-r66-v1",
+  "title": "鱼类COI验证参考库",
+  "records": 264,
+  "species": 66,
+  "dataset": "Marine fishes (from Australia) COI barcode reference library, v3",
+  "doi": "10.25919/8haz-aa91",
+  "license": "CC BY 4.0",
+  "attribution": "Appleyard, Ward, Pogonoski, Graham, Last, Deagle & Holmes (2024), CSIRO v3. Subset selection and cleaning by this project.",
+  "models": {
+    "rf_base": {
+      "filename": "rf_base.joblib",
+      "reference_size": 4,
+      "specification": {
+        "name": "rf_base",
+        "estimator": "forest",
+        "features": "base"
+      },
+      "features": [
+        "length_bp",
+        "top_identity",
+        "top_coverage",
+        "top_bits_per_base",
+        "species_margin",
+        "runner_observed"
+      ],
+      "threshold": 0.62,
+      "oof": {
+        "threshold": 0.62,
+        "known_correct": 0.9805555555555555,
+        "unknown_false": 0.01,
+        "balanced_utility": 0.9852777777777778
+      },
+      "fitting_cases": 960,
+      "fitting_positives": 360,
+      "model_sha256": "8263fa433d86f69d788580a6db03d802044cf1c03086a4e2b1d011e9a6173ae3",
+      "parameters": {
+        "trees": 200,
+        "importance": {
+          "length_bp": 0.0017230741158611516,
+          "top_identity": 0.4136606959347285,
+          "top_coverage": 0.06402380350538375,
+          "top_bits_per_base": 0.40634013140527914,
+          "species_margin": 0.11425229503874738,
+          "runner_observed": 0.0
+        }
+      },
+      "seconds": 2.0008142999722622,
+      "reload_verified": true,
+      "native_external": {
+        "queries": 73,
+        "parents": 73,
+        "known_queries": 55,
+        "unknown_queries": 18,
+        "known_species": 27,
+        "unknown_species": 12,
+        "known_correct_assignments": 45,
+        "known_wrong_assignments": 1,
+        "known_assigned_queries": 46,
+        "unknown_false_assignments": 2,
+        "known_correct_assignment_rate_micro": 0.8181818181818182,
+        "known_correct_assignment_rate_macro_species": 0.8395061728395061,
+        "known_assignment_coverage_macro_species": 0.8518518518518519,
+        "known_assigned_accuracy_micro": 0.9782608695652174,
+        "unknown_false_assignment_rate_micro": 0.1111111111111111,
+        "unknown_false_assignment_rate_macro_species": 0.16666666666666666,
+        "balanced_utility": 0.8364197530864197,
+        "unknown_false_assignment_by_stratum_macro_species": {
+          "congeneric_unknown": 0.25,
+          "novel_genus_unknown": 0.0
+        }
+      }
+    },
+    "lr_base": {
+      "filename": "lr_base.joblib",
+      "reference_size": 4,
+      "specification": {
+        "name": "lr_base",
+        "estimator": "logistic",
+        "features": "base"
+      },
+      "features": [
+        "length_bp",
+        "top_identity",
+        "top_coverage",
+        "top_bits_per_base",
+        "species_margin",
+        "runner_observed"
+      ],
+      "threshold": 0.75,
+      "oof": {
+        "threshold": 0.75,
+        "known_correct": 0.9777777777777777,
+        "unknown_false": 0.013333333333333334,
+        "balanced_utility": 0.9822222222222222
+      },
+      "fitting_cases": 960,
+      "fitting_positives": 360,
+      "model_sha256": "c024fc8dace3df7e5e511e3166a9966918b64834dcf8751764c9d8f45b39d775",
+      "parameters": {
+        "coefficients": {
+          "length_bp": -0.1864420046498338,
+          "top_identity": 3.571251465938203,
+          "top_coverage": 0.4631530837025534,
+          "top_bits_per_base": 3.808276208429133,
+          "species_margin": 1.0887229539711172,
+          "runner_observed": 0.0
+        },
+        "mean": [
+          275.58958333333334,
+          0.903581937500003,
+          0.9928175627850226,
+          1.3644042157606253,
+          0.1274354845150746,
+          1.0
+        ],
+        "scale": [
+          173.52062286126034,
+          0.07249145890778735,
+          0.02771556822289205,
+          0.3324233020155519,
+          0.13986410067478888,
+          1.0
+        ],
+        "iterations": [
+          14
+        ]
+      },
+      "seconds": 0.3865372999571264,
+      "reload_verified": true,
+      "native_external": {
+        "queries": 73,
+        "parents": 73,
+        "known_queries": 55,
+        "unknown_queries": 18,
+        "known_species": 27,
+        "unknown_species": 12,
+        "known_correct_assignments": 45,
+        "known_wrong_assignments": 1,
+        "known_assigned_queries": 46,
+        "unknown_false_assignments": 2,
+        "known_correct_assignment_rate_micro": 0.8181818181818182,
+        "known_correct_assignment_rate_macro_species": 0.8395061728395061,
+        "known_assignment_coverage_macro_species": 0.8518518518518519,
+        "known_assigned_accuracy_micro": 0.9782608695652174,
+        "unknown_false_assignment_rate_micro": 0.1111111111111111,
+        "unknown_false_assignment_rate_macro_species": 0.16666666666666666,
+        "balanced_utility": 0.8364197530864197,
+        "unknown_false_assignment_by_stratum_macro_species": {
+          "congeneric_unknown": 0.25,
+          "novel_genus_unknown": 0.0
+        }
+      }
+    }
+  },
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "fitting_cases": 960,
+  "fitting_known_species": 36,
+  "fitting_unknown_species": 30,
+  "cv": "3 folds grouped by genus; no masked augmentation",
+  "binary_target": "Accept the highest retrieved species candidate, or require review",
+  "native_external_rule": {
+    "queries": 73,
+    "parents": 73,
+    "known_queries": 55,
+    "unknown_queries": 18,
+    "known_species": 27,
+    "unknown_species": 12,
+    "known_correct_assignments": 46,
+    "known_wrong_assignments": 1,
+    "known_assigned_queries": 47,
+    "unknown_false_assignments": 2,
+    "known_correct_assignment_rate_micro": 0.8363636363636363,
+    "known_correct_assignment_rate_macro_species": 0.8765432098765432,
+    "known_assignment_coverage_macro_species": 0.8888888888888888,
+    "known_assigned_accuracy_micro": 0.9787234042553191,
+    "unknown_false_assignment_rate_micro": 0.1111111111111111,
+    "unknown_false_assignment_rate_macro_species": 0.16666666666666666,
+    "balanced_utility": 0.8549382716049382,
+    "unknown_false_assignment_by_stratum_macro_species": {
+      "congeneric_unknown": 0.25,
+      "novel_genus_unknown": 0.0
+    }
+  },
+  "files": {
+    "reference.fasta": "f299c84de0f0cf3ccebb5b9ebdea06c1a234888519fc5e61deb4283f8e7a3da2",
+    "reference.tsv": "f52a5e6bb07499a38e8174e9528c318f142f0612002bd056d999b8d1a634fa80",
+    "policy.json": "d4b7df900fba4135adfd547552d7f476958430fe0310e76683540deed84df853",
+    "rf_base.joblib": "8263fa433d86f69d788580a6db03d802044cf1c03086a4e2b1d011e9a6173ae3",
+    "lr_base.joblib": "c024fc8dace3df7e5e511e3166a9966918b64834dcf8751764c9d8f45b39d775",
+    "examples.json": "fb6715a324e79a53f4662494bad0833a0e4058615f62ebf756cb6ae27a02ed94"
+  }
+}

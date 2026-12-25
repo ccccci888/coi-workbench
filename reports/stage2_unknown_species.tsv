@@ -1,0 +1,5 @@
+species	stratum	parents	queries	false_assignments	false_assignment_rate
+Arripis trutta	novel_genus_unknown	8	80	0	0.0
+Paristiopterus labiosus	congeneric_unknown	3	30	30	1.0
+Terapon theraps	novel_genus_unknown	5	50	1	0.02
+Upeneus tragula	congeneric_unknown	4	40	7	0.175

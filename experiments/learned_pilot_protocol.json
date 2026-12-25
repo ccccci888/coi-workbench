@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "seed": 2026120702,
+  "scope": "Small supervised accept-or-review pilot using existing development artifacts. No product changes, final-test access or independent-validation claim.",
+  "target": "1 only if the top species is correct, belongs to the known reference task, and has a unique top score; otherwise 0",
+  "training_cases": "Existing calibration cases only: 400 known, 320 real unknown, optionally 100 species-masked unknown views",
+  "cross_validation": "Three species-disjoint folds, separately round-robin stratified over known and real-unknown species. All descendants and masked views share their species fold.",
+  "threshold_selection": "OOF scores on the same original 720 calibration cases for every model; maximize 0.5 known-correct + 0.5 macro-species real-unknown rejection, subject to known-correct >= 0.95",
+  "score_threshold_grid": {"start": 0.0, "stop": 1.0, "step": 0.01},
+  "threshold_tie_break": "Higher utility, higher known-correct, closest to 0.5, then lower score threshold",
+  "known_correct_floor": 0.95,
+  "weighting": "Equal weight per species inside known/unknown groups; budgets 0.5 known and 0.5 real unknown, or 0.5 known/0.25 real unknown/0.25 masked unknown. Same total fitting weight as the original cases in that training fold.",
+  "base_features": ["length_bp", "top_identity", "top_coverage", "top_bits_per_base", "species_margin", "runner_observed"],
+  "local_features": ["reference_pair_divergence", "reference_pair_overlap", "reference_pair_observed", "close_species_fraction", "top5_score_entropy", "top5_same_genus_fraction"],
+  "local_reference_definition": "Project top two different-species reference HSP bases onto original query coordinates; compare reference bases on their common covered positions. No query species label enters any feature.",
+  "local_score_neighborhood_fraction": 0.03,
+  "local_entropy_temperature": 0.05,
+  "models": [
+    {"name": "lr_base", "estimator": "logistic", "features": "base", "hard_cases": false},
+    {"name": "lr_local", "estimator": "logistic", "features": "local", "hard_cases": false},
+    {"name": "lr_local_hard", "estimator": "logistic", "features": "local", "hard_cases": true},
+    {"name": "rf_base_hard", "estimator": "forest", "features": "base", "hard_cases": true},
+    {"name": "rf_local_hard", "estimator": "forest", "features": "local", "hard_cases": true}
+  ],
+  "logistic": {"C": 1.0, "max_iter": 2000, "solver": "lbfgs"},
+  "forest": {"n_estimators": 200, "max_depth": 6, "min_samples_leaf": 5, "max_features": "sqrt", "n_jobs": 2},
+  "shared_guard": "Every baseline and learned model withholds assignment for cross-species equal top scores or no hit",
+  "replay": "Previously inspected 600 development queries; exploratory only. Replay labels never select features, hyperparameters or score thresholds.",
+  "score_interpretation": "Classifier scores are not externally calibrated correctness probabilities. Training a model alone is not evidence of innovation."
+}

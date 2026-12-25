@@ -1,0 +1,48 @@
+{
+  "stage": 3,
+  "reference_sha256": "5b7669cf2143034de23c728060bdf8e027395c89b5f9c22631d3426da058b7fe",
+  "reference_metadata_sha256": "9229c792a6891d19962d320034f43383ef4e2e0d0f60b06c08066786c92eb591",
+  "evaluated_query_length_bp": [
+    100,
+    707
+  ],
+  "policies": {
+    "stage2_fixed": {
+      "kind": "fixed",
+      "thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      }
+    },
+    "tie_guard": {
+      "kind": "tie_guard",
+      "thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      }
+    },
+    "hard_fixed": {
+      "kind": "tie_guard",
+      "thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      }
+    },
+    "hard_evidence": {
+      "kind": "tie_guard",
+      "thresholds": {
+        "identity_percent": 95.0,
+        "coverage_fraction": 0.8,
+        "species_margin_fraction": 0.0
+      }
+    }
+  },
+  "hardcase_manifest_sha256": "7dbe3f9510854542a9a56e6cd4eec9b651a10fe14ef984c484bcde1a440a96b1",
+  "stage2_policy_sha256": "35f7c2f914a907d7dd0ace42a333379d9232802c81b800025a521d099768d4f7",
+  "scope": "Exploratory follow-up; final-test and external performance not established",
+  "genus_evidence_only": true,
+  "default_method": "tie_guard"
+}

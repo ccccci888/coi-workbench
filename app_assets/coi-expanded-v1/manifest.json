@@ -1,0 +1,55 @@
+{
+  "dataset": "Marine fishes (from Australia) COI barcode reference library, v3",
+  "doi": "10.25919/8haz-aa91",
+  "license": "CC BY 4.0",
+  "attribution": "Appleyard, Ward, Pogonoski, Graham, Last, Deagle & Holmes (2024), CSIRO v3. Subset selection and cleaning by this project.",
+  "id": "coi-expanded-v1",
+  "title": "鱼类 COI 扩展参考库",
+  "records": 7285,
+  "species": 1763,
+  "models": {},
+  "search": {
+    "task": "megablast",
+    "word_size": 16,
+    "minimum_identity": 85.0
+  },
+  "expanded_validation": {
+    "evaluation_scope": "New specimen/group-disjoint holdout from same original source. Old final test excluded and not evaluated.",
+    "thresholds": {
+      "identity_percent": 99.0,
+      "coverage_fraction": 0.9,
+      "species_margin_fraction": 0.0
+    },
+    "calibration": {
+      "known": 120,
+      "unknown": 48,
+      "correct": 111,
+      "wrong_known": 3,
+      "false_unknown": 5,
+      "top1_known": 116
+    },
+    "held_out": {
+      "known": 120,
+      "unknown": 48,
+      "correct": 115,
+      "wrong_known": 0,
+      "false_unknown": 2,
+      "top1_known": 120
+    },
+    "historical_threshold_on_expanded_holdout": {
+      "known": 120,
+      "unknown": 48,
+      "correct": 118,
+      "wrong_known": 0,
+      "false_unknown": 10,
+      "top1_known": 120
+    }
+  },
+  "single_group_species": 528,
+  "files": {
+    "reference.fasta": "e767d5b3f4d57cf2fd04cb338a9e1361e6fcc9b1e793d438e88701b2c19e2ffd",
+    "reference.tsv": "46af8188dc10fda7fd74e79b2236363d1dd72ac9641dd266b4d07226110c733c",
+    "policy.json": "71f6d791a0b9e06dd806c3645ed7e2986d1759d036bda940413f68da00cbc72d",
+    "examples.json": "fb6715a324e79a53f4662494bad0833a0e4058615f62ebf756cb6ae27a02ed94"
+  }
+}

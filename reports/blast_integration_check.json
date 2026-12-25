@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "real_query_expected_species": true,
+    "reverse_fragment_expected_species": true,
+    "reverse_fragment_negative_strand": true,
+    "synthetic_random_has_no_hit_under_current_parameters": true
+  },
+  "expected_development_species": "Squalus edmundsi",
+  "development_source_id": "FOA105-04",
+  "notes": [
+    "Only the first query is a full real development specimen.",
+    "The reverse fragment is derived from that development specimen; the negative control is synthetic.",
+    "These are engineering checks, not a short-fragment accuracy estimate or an external validation."
+  ]
+}

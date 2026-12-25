@@ -1,0 +1,24 @@
+name: coi-workbench
+services:
+  workbench:
+    build: .
+    restart: unless-stopped
+    mem_limit: 512m
+    cpus: 1.0
+    environment:
+      COI_PUBLIC_HOST: ${COI_PUBLIC_HOST:?Set the public hostname first}
+    ports:
+      - "127.0.0.1:18787:8000"
+    volumes:
+      - demo-data:/app/var/demo
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import os,urllib.request as u; u.urlopen(u.Request('http://127.0.0.1:8000/api/health',headers={'Host':os.environ['COI_PUBLIC_HOST']}),timeout=5)"
+      interval: 30s
+      timeout: 8s
+      start_period: 45s
+volumes:
+  demo-data:
