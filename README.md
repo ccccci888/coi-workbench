@@ -6,6 +6,8 @@
 
 工作台在本机运行，适合已有鱼类线粒体 COI 序列的样本复核与教学实验。默认参考库包含 **1,763 种鱼、7,285 条序列**，以澳大利亚及周边海域的海鱼为主。仓库提供示例文件和参考库，首次体验无需自行采样、下载原始数据或训练模型。
 
+**在线演示**：<https://119.3.227.249/>（无需安装，打开即用）。
+
 [安装与排错](docs/workbench.md) · [公网演示部署](docs/deploy.md) · [示例 FASTA](src/fishbarcode/workbench/static/fish-coi-test.fasta) · [参考库评估](docs/expanded_reference_report.md) · [实验结果](docs/coi_fragment_experiment.md)
 
 ## 快速开始
