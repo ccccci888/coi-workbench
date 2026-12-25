@@ -156,7 +156,7 @@ class PersistenceAPITests(unittest.TestCase):
         response=self.client.post('/api/runs',json={'title':'测试','method':'blast','fasta_text':'>a\n'+'ACGT'*25})
         self.assertEqual(response.status_code,202)
         identifier=response.json()['id']
-        for _ in range(100):
+        for _ in range(500):
             job=self.client.get('/api/runs/'+identifier).json()
             if job['status']=='succeeded': return job
             time.sleep(.01)

@@ -1,5 +1,7 @@
 # COI Workbench · 鱼类 DNA 条形码识别与证据分析系统
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![tests](https://github.com/ccccci888/coi-workbench/actions/workflows/tests.yml/badge.svg)](https://github.com/ccccci888/coi-workbench/actions/workflows/tests.yml)
+
 把一条鱼类 COI 序列粘贴到浏览器里，查看最接近的候选鱼种、比对覆盖度和需要复核的原因。也可以选两种鱼，移动同一条序列上的窗口，观察哪些碱基能帮你区分它们。
 
 工作台在本机运行，适合已有鱼类线粒体 COI 序列的样本复核与教学实验。默认参考库包含 **1,763 种鱼、7,285 条序列**，以澳大利亚及周边海域的海鱼为主。仓库提供示例文件和参考库，首次体验无需自行采样、下载原始数据或训练模型。
